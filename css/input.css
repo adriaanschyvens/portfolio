@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-myblue: #0f52ba;
+  --color-myblue-800: #0c3f90;
+  --color-myred: #4a1620;
+  --color-myred-800: #6d212f;
+  --color-mywhite: #f5f0e8;
+  --color-mywhite-light: #faf8f4;
+  --color-mywhite-medlight: #f8f4ee;
+  --font-sans: "Source Sans 3", sans-serif;
+}
