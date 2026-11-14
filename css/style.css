@@ -1,0 +1,11 @@
+body {
+  font-family: "Source Sans 3", sans-serif;
+}
+@import "tailwindcss";
+@theme {
+  --color-myblue: #0f52ba;
+  --color-myred: #4a1620;
+  --color-mywhite: #f5f0e8;
+  --color-mywhite-light: #faf8f4;
+  --color-mywhite-medlight: #f8f4ee;
+}

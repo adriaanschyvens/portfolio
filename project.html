@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homelab - Adriaan Schyvens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-myblue: #0f52ba;
+        --color-myred: #4a1620;
+        --color-mywhite: #f5f0e8;
+        --color-mywhite-light: #faf8f4;
+        --color-mywhite-medlight: #f8f4ee;
+      }
+    </style>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="logofiles/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="logofiles/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="logofiles/apple-touch-icon.png" />
+  </head>
+  <body class="bg-mywhite-light text-lg text-stone-800">
+    <a
+      href="#inhoud"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+      >Ga naar de inhoud</a
+    >
+    <div class="max-w-6xl mx-auto px-4">
+      <header
+        class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4"
+      >
+        <a href="index.html" class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+          ><svg
+            class="w-full"
+            viewBox="0 0 220 150"
+            role="img"
+            aria-label="Adriaan Schyvens, naar de startpagina"
+          >
+            <rect width="220" height="150" rx="16" fill="#0f52ba" />
+            <g>
+              <circle
+                cx="30"
+                cy="26"
+                r="7"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2.4"
+              />
+              <circle
+                cx="48"
+                cy="26"
+                r="7"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2.4"
+              />
+              <path
+                d="M36,25 Q39,22 42,25"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2.2"
+              />
+            </g>
+            <g
+              fill="none"
+              stroke="#f5f0e8"
+              stroke-width="2"
+            >
+              <circle cx="138" cy="28" r="9" />
+              <ellipse cx="138" cy="28" rx="4" ry="9" />
+              <path d="M129,28 H147" />
+            </g>
+            <g>
+              <circle cx="168" cy="36" r="2" fill="#f5f0e8" />
+              <path
+                d="M163.8,31.8 A6,6 0 0 1 172.2,31.8 M160.2,28.2 A11,11 0 0 1 175.8,28.2 M156.7,24.7 A16,16 0 0 1 179.3,24.7"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </g>
+            <g>
+              <path
+                d="M198,18 L206.7,23 L206.7,33 L198,38 L189.3,33 L189.3,23 Z M198,28 L189.3,23 M198,28 L206.7,23 M198,28 V38"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </g>
+            <g>
+              <path
+                transform="translate(70.00,106) scale(0.0480,-0.0480)"
+                d="M43 0 229 730H371L558 0H448L404 185H197L153 0ZM217 275H383L333 485Q320 541 311.5 582Q303 623 300 639Q297 623 289 582Q281 541 267 486Z"
+                fill="#f5f0e8"
+              />
+              <circle cx="113.20" cy="101.00" r="7.00" fill="#f5f0e8" />
+              <circle cx="113.20" cy="101.00" r="4.80" fill="#4a1620" />
+              <path
+                transform="translate(127.60,106) scale(0.0480,-0.0480)"
+                d="M303 -10Q195 -10 130 47Q65 104 65 203H171Q171 148 207 116.5Q243 85 303 85Q362 85 396 117Q430 149 430 202Q430 242 408 272Q386 302 345 313L240 341Q166 361 123.5 414Q81 467 81 541Q81 601 107.5 645.5Q134 690 183 715Q232 740 297 740Q362 740 411.5 715Q461 690 488.5 645.5Q516 601 516 542H410Q410 589 378.5 617.5Q347 646 297 646Q247 646 216.5 617.5Q186 589 186 543Q186 506 206.5 481Q227 456 264 446L372 417Q448 397 492 339Q536 281 536 202Q536 137 507 89.5Q478 42 426 16Q374 -10 303 -10Z"
+                fill="#f5f0e8"
+              />
+            </g>
+            <rect
+              x="70"
+              y="52"
+              width="0"
+              height="62"
+              fill="#0f52ba"
+            />
+            <g>
+              <path
+                d="M28,62 L54,83 L28,104"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="17"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M28,62 L54,83 L28,104"
+                fill="none"
+                stroke="#4a1620"
+                stroke-width="11"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </g>
+            <rect
+              x="159.40"
+              y="100.00"
+              width="26.80"
+              height="7.01"
+              rx="2"
+              fill="#faf8f4"
+            />
+          </svg>
+        </a>
+
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+
+        <label
+          for="menu-knop"
+          class="cursor-pointer rounded-lg p-1 transition-colors hover:bg-stone-200/60 peer-checked:bg-myblue/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-myblue md:hidden"
+        >
+          <img
+            src="logofiles/menu-serverrack.svg"
+            alt="Menu"
+            width="48"
+            height="48"
+            class="size-12"
+          />
+        </label>
+
+        <nav
+          aria-label="Hoofdmenu"
+          class="hidden w-full text-base peer-checked:block md:block md:w-auto"
+        >
+          <ul class="flex flex-col md:flex-row md:gap-2">
+            <li>
+              <a
+                href="index.html"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="portfolio.html"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Portfolio</a
+              >
+            </li>
+            <li>
+              <a
+                href="project.html"
+                aria-current="page"
+                class="block rounded-lg bg-myblue px-3 py-2 font-semibold text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Project</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="grid grid-cols-1 items-start gap-8 py-8 lg:grid-cols-4">
+        <main id="inhoud" class="flex flex-col gap-8 lg:col-span-3">
+          <section
+            class="flex flex-col items-center gap-3 rounded-lg bg-[url(images/sfeerbeeld-02.jpg)] bg-cover bg-center bg-myblue/50 bg-blend-multiply px-6 py-12 text-center"
+          >
+            <h1
+              class="text-3xl font-semibold tracking-tight text-white md:text-5xl text-shadow-lg text-shadow-black/40"
+            >
+              Homelab
+            </h1>
+            <p
+              class="text-lg text-stone-100 text-shadow-lg text-shadow-black/40"
+            >
+              Voorlopige tekst: het project in één zin.
+            </p>
+          </section>
+
+          <section class="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <div class="flex flex-col gap-4 leading-relaxed md:col-span-2">
+              <h2 class="text-2xl font-semibold md:text-3xl">Wat ik maakte</h2>
+              <p>Beschrijving van een project.</p>
+            </div>
+            <div class="flex flex-col gap-4">
+              <figure class="flex flex-col gap-2">
+                <img
+                  src="images/placeholder.png"
+                  width="678"
+                  height="452"
+                  alt="Voorlopige afbeelding 1"
+                  class="aspect-video w-full rounded-lg object-cover"
+                />
+                <figcaption class="text-sm text-stone-600">
+                  Voorlopig bijschrift bij afbeelding 1.
+                </figcaption>
+              </figure>
+              <figure class="flex flex-col gap-2">
+                <img
+                  src="images/placeholder.png"
+                  width="678"
+                  height="452"
+                  alt="Voorlopige afbeelding 2"
+                  class="aspect-video w-full rounded-lg object-cover"
+                />
+                <figcaption class="text-sm text-stone-600">
+                  Voorlopig bijschrift bij afbeelding 2.
+                </figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+            <h2 class="text-2xl font-semibold md:text-3xl sm:col-span-2">
+              Werkwijze
+            </h2>
+            <img
+              src="images/placeholder.png"
+              width="678"
+              height="452"
+              alt="Voorlopige afbeelding 3"
+              class="aspect-video w-full rounded-lg object-cover"
+            />
+            <img
+              src="images/placeholder.png"
+              width="678"
+              height="452"
+              alt="Voorlopige afbeelding 4"
+              class="aspect-video w-full rounded-lg object-cover"
+            />
+            <p class="leading-relaxed sm:col-span-2">
+              Voorlopige tekst over het verloop van het project.
+            </p>
+          </section>
+        </main>
+
+        <aside
+          class="grid grid-cols-1 gap-4 border-t border-stone-200 pt-8 sm:grid-cols-3 lg:grid-cols-1 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8"
+        >
+          <img
+            src="images/placeholder.png"
+            width="678"
+            height="452"
+            alt="Voorlopige afbeelding van het project"
+            class="aspect-video w-full rounded-lg object-cover"
+          />
+          <div
+            class="flex flex-col gap-2 leading-relaxed sm:col-span-2 lg:col-span-1"
+          >
+            <h2 class="text-xl font-semibold">Over dit project</h2>
+            <p>Temp tekst: gebruikte tools</p>
+            <ul class="flex flex-col gap-2 text-blue-900">
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Temp: gebruikte tool 1
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Temp: gebruikte tool 2
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Temp: gebruikte tool 3
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+      <footer
+        class="flex flex-col gap-2 border-t border-stone-200 py-6 text-sm text-stone-600 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <p>&copy; 2026 Adriaan Schyvens</p>
+        <img
+          src="logofiles/logo-naam.svg"
+          alt=""
+          width="220"
+          height="150"
+          class="w-24"
+        />
+      </footer>
+    </div>
+  </body>
+</html>
