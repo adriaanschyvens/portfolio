@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home - Adriaan Schyvens</title>
+    <meta
+      name="description"
+      content="Adriaan Schyvens, student systeem- en netwerkbeheer aan AP Hogeschool Antwerpen. Ontdek wie ik ben, wat ik studeer en aan welke projecten ik werk."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -228,15 +232,23 @@
 
           <section class="grid grid-cols-1 gap-6 md:grid-cols-3">
             <div class="flex flex-col gap-4 leading-relaxed md:col-span-2">
-              <h2 class="text-2xl font-semibold md:text-3xl">Over mij</h2>
-              <p class="text-2xl leading-snug md:text-3xl">
+              <h2 class="text-2xl leading-snug md:text-3xl">
                 <span class="font-semibold"
                   >Ik zoek graag naar oplossingen,</span
                 >
                 waar ze ook te vinden zijn.
+              </h2>
+              <p>
+                Ik studeer systeem- en netwerkbeheer aan AP Hogeschool
+                Antwerpen. Naast de lessen bouw ik thuis een eigen homelab,
+                waarin ik servers, netwerken en Linux uitprobeer zoals in een
+                echt bedrijf.
               </p>
-              <p>Voorlopige tekst: wie ik ben en wat ik doe.</p>
-              <p>Voorlopige tekst: waar ik naartoe wil.</p>
+              <p>
+                Later wil ik als systeem- of netwerkbeheerder aan de slag, op
+                een plek waar ik problemen geduldig kan uitzoeken en oplossen.
+                Elk project hier is een stap in die richting.
+              </p>
               <p>
                 Bekijk
                 <a
@@ -261,11 +273,11 @@
                 class="h-40 w-40 rounded-full object-cover"
               />
               <img
-                src="images/placeholder.png"
-                width="678"
-                height="452"
-                alt="Voorlopige afbeelding"
-                class="aspect-video w-full rounded-lg object-cover"
+                src="images/annacon-groepsfoto.jpg"
+                width="1200"
+                height="900"
+                alt="Adriaan Schyvens met een groep op het evenement ANNACON"
+                class="aspect-4/3 w-full rounded-lg object-cover"
               />
             </div>
           </section>
@@ -275,17 +287,32 @@
           class="grid grid-cols-1 gap-4 border-t border-stone-200 pt-8 sm:grid-cols-3 lg:grid-cols-1 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8"
         >
           <img
-            src="images/placeholder.png"
-            width="678"
-            height="452"
-            alt="Voorlopige afbeelding van een project"
+            src="images/homelab-thumbnail.png"
+            width="1920"
+            height="1080"
+            alt="Illustratie van het homelab: een firewall tussen het internet en zes virtuele machines"
             class="aspect-video w-full rounded-lg object-cover"
           />
           <div
             class="flex flex-col gap-2 leading-relaxed sm:col-span-2 lg:col-span-1"
           >
-            <h2 class="text-xl font-semibold">Project</h2>
-            <p>Voorlopige tekst over een project.</p>
+            <h2 class="text-xl font-semibold">
+              <a
+                href="project.html"
+                class="hover:text-myblue hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Homelab</a
+              >
+            </h2>
+            <p>
+              Op mijn laptop bouw ik een klein bedrijfsnetwerk na in VMware.
+              Een Windows Server-domeincontroller regelt Active Directory, DNS
+              en DHCP, en een pfSense-firewall verbindt alles met het internet.
+            </p>
+            <a
+              href="project.html"
+              class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >Lees meer over dit project</a
+            >
           </div>
         </aside>
       </div>

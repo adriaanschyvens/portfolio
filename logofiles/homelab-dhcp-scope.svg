@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1600" height="900" fill="#FAF8F5"/>
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#1652C0" flood-opacity="0.12"/></filter></defs>
+<text x="80" y="118" font-size="54" font-weight="700" fill="#23262B">DHCP-scope "Lab"</text>
+<text x="80" y="164" font-size="27" fill="#5B6270">op DC01 · Windows Server 2025 Core · netwerk <tspan font-family="DejaVu Sans Mono" fill="#23262B">10.10.10.0/24</tspan></text>
+<rect x="70.0" y="300" width="160" height="150" rx="16" fill="#fff" stroke="#1652C0" stroke-width="3" filter="url(#sh)"/>
+<text x="150.0" y="368" font-size="30" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1652C0">.1</text>
+<text x="150.0" y="412" font-size="24" font-weight="600" text-anchor="middle" fill="#23262B">Host</text>
+<rect x="242.0" y="300" width="160" height="150" rx="16" fill="#fff" stroke="#1652C0" stroke-width="3" filter="url(#sh)"/>
+<text x="322.0" y="368" font-size="30" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1652C0">.10</text>
+<text x="322.0" y="412" font-size="24" font-weight="600" text-anchor="middle" fill="#23262B">DC01</text>
+<rect x="414.0" y="300" width="160" height="150" rx="16" fill="#fff" stroke="#1652C0" stroke-width="3" filter="url(#sh)"/>
+<text x="494.0" y="368" font-size="30" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1652C0">.11</text>
+<text x="494.0" y="412" font-size="24" font-weight="600" text-anchor="middle" fill="#23262B">Member</text>
+<rect x="586.0" y="300" width="190" height="150" rx="16" fill="#fff" stroke="#1652C0" stroke-width="3" filter="url(#sh)"/>
+<text x="681.0" y="368" font-size="30" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1652C0">.20–.22</text>
+<text x="681.0" y="412" font-size="24" font-weight="600" text-anchor="middle" fill="#23262B">Linux</text>
+<rect x="788.0" y="300" width="560" height="150" rx="16" fill="#1652C0" stroke="#1652C0" stroke-width="3" filter="url(#sh)"/>
+<text x="1068.0" y="368" font-size="38" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#fff">.100 – .200</text>
+<text x="1068.0" y="412" font-size="26" font-weight="600" text-anchor="middle" fill="#fff">DHCP-pool voor clients</text>
+<rect x="1360.0" y="300" width="170" height="150" rx="16" fill="#fff" stroke="#1652C0" stroke-width="3" filter="url(#sh)"/>
+<text x="1445.0" y="368" font-size="30" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1652C0">.254</text>
+<text x="1445.0" y="412" font-size="24" font-weight="600" text-anchor="middle" fill="#23262B">pfSense</text>
+<path d="M76.0 270 v-14 H770.0 v14" fill="none" stroke="#5B6270" stroke-width="3" stroke-linejoin="round"/>
+<text x="423.0" y="242" font-size="24" font-weight="600" text-anchor="middle" fill="#5B6270">Vaste adressen (servers)</text>
+<path d="M794.0 270 v-14 H1342.0 v14" fill="none" stroke="#1652C0" stroke-width="3" stroke-linejoin="round"/>
+<text x="1068.0" y="242" font-size="24" font-weight="600" text-anchor="middle" fill="#1652C0">Automatisch uitgedeeld</text>
+<path d="M1366.0 270 v-14 H1524.0 v14" fill="none" stroke="#5B6270" stroke-width="3" stroke-linejoin="round"/>
+<text x="1445.0" y="242" font-size="24" font-weight="600" text-anchor="middle" fill="#5B6270">Gateway</text>
+<rect x="100.0" y="560" width="440" height="230" rx="18" fill="#fff" stroke="#D8DCE4" stroke-width="2" filter="url(#sh)"/>
+<rect x="100.0" y="560" width="10" height="230" rx="5" fill="#1652C0"/>
+<text x="144.0" y="622" font-size="25" fill="#5B6270">Router (optie 003)</text>
+<text x="144.0" y="688" font-size="40" font-family="DejaVu Sans Mono" fill="#1652C0">10.10.10.254</text>
+<text x="144.0" y="742" font-size="24" font-weight="600" fill="#23262B">pfSense-firewall</text>
+<rect x="580.0" y="560" width="440" height="230" rx="18" fill="#fff" stroke="#D8DCE4" stroke-width="2" filter="url(#sh)"/>
+<rect x="580.0" y="560" width="10" height="230" rx="5" fill="#1652C0"/>
+<text x="624.0" y="622" font-size="25" fill="#5B6270">DNS-server (optie 006)</text>
+<text x="624.0" y="688" font-size="40" font-family="DejaVu Sans Mono" fill="#1652C0">10.10.10.10</text>
+<text x="624.0" y="742" font-size="24" font-weight="600" fill="#23262B">DC01 · homelab.lan</text>
+<rect x="1060.0" y="560" width="440" height="230" rx="18" fill="#fff" stroke="#D8DCE4" stroke-width="2" filter="url(#sh)"/>
+<rect x="1060.0" y="560" width="10" height="230" rx="5" fill="#1652C0"/>
+<text x="1104.0" y="622" font-size="25" fill="#5B6270">Grootte van de pool</text>
+<text x="1104.0" y="688" font-size="42" font-weight="700" fill="#23262B">101 adressen</text>
+<text x="1104.0" y="742" font-size="24" font-weight="600" fill="#23262B">.100 tot en met .200</text>
+</svg>

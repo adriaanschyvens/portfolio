@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1600" height="900" fill="#FAF8F5"/>
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#1652C0" flood-opacity="0.12"/></filter></defs>
+<rect x="170" y="410" width="1260" height="430" rx="36" fill="#EDF2FB" stroke="#1652C0" stroke-width="4" stroke-dasharray="14 10"/>
+<line x1="800" y1="620" x2="430" y2="620" stroke="#23262B" stroke-width="6"/>
+<line x1="800" y1="620" x2="1170" y2="620" stroke="#23262B" stroke-width="6"/>
+<path d="M600 286 C600 460 430 320 430 520" fill="none" stroke="#1652C0" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
+<path d="M1000 286 C1000 460 430 320 430 520" fill="none" stroke="#1652C0" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
+<path d="M1000 286 C1000 460 1170 320 1170 520" fill="none" stroke="#1652C0" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
+<rect x="210" y="800" width="240" height="80" rx="40" fill="#1652C0"/>
+<g transform="translate(262 840) scale(0.62) translate(-262 -840)"><rect x="212" y="806" width="100" height="22" rx="6" fill="none" stroke="#fff" stroke-width="6"/><rect x="212" y="834" width="100" height="22" rx="6" fill="none" stroke="#fff" stroke-width="6"/><rect x="212" y="862" width="100" height="22" rx="6" fill="none" stroke="#fff" stroke-width="6"/></g>
+<text x="306" y="850" font-size="28" font-weight="700" fill="#fff">VMware</text>
+<circle cx="430" cy="620" r="100" fill="#fff" stroke="#1652C0" stroke-width="4" filter="url(#sh)"/>
+<g transform="translate(430 620) scale(1.35) translate(-430 -620)"><rect x="384" y="576" width="92" height="24" rx="6" fill="none" stroke="#1652C0" stroke-width="6"/><circle cx="402" cy="588" r="4.5" fill="#1652C0"/><line x1="432" y1="588" x2="460" y2="588" stroke="#1652C0" stroke-width="6" stroke-linecap="round"/><rect x="384" y="606" width="92" height="24" rx="6" fill="none" stroke="#1652C0" stroke-width="6"/><circle cx="402" cy="618" r="4.5" fill="#1652C0"/><line x1="432" y1="618" x2="460" y2="618" stroke="#1652C0" stroke-width="6" stroke-linecap="round"/><rect x="384" y="636" width="92" height="24" rx="6" fill="none" stroke="#1652C0" stroke-width="6"/><circle cx="402" cy="648" r="4.5" fill="#1652C0"/><line x1="432" y1="648" x2="460" y2="648" stroke="#1652C0" stroke-width="6" stroke-linecap="round"/></g>
+<text x="430" y="762" font-size="28" font-weight="600" text-anchor="middle" fill="#23262B">Windows Server</text>
+<circle cx="800" cy="620" r="100" fill="#fff" stroke="#1652C0" stroke-width="4" filter="url(#sh)"/>
+<g transform="translate(800 620) scale(1.35) translate(-800 -620)"><path d="M800 568 L844 584 V622 C844 650 824 666 800 676 C776 666 756 650 756 622 V584 Z" fill="none" stroke="#1652C0" stroke-width="7" stroke-linejoin="round"/><path d="M782 622 l13 13 l24 -26" fill="none" stroke="#1652C0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="800" y="762" font-size="28" font-weight="600" text-anchor="middle" fill="#23262B">pfSense</text>
+<circle cx="1170" cy="620" r="100" fill="#fff" stroke="#1652C0" stroke-width="4" filter="url(#sh)"/>
+<g transform="translate(1170 620) scale(1.35) translate(-1170 -620)"><rect x="1114" y="576" width="112" height="88" rx="12" fill="#23262B"/><text x="1132" y="636" font-size="40" font-weight="700" font-family="DejaVu Sans Mono" fill="#fff">$_</text></g>
+<text x="1170" y="762" font-size="28" font-weight="600" text-anchor="middle" fill="#23262B">Linux</text>
+<circle cx="600" cy="200" r="86" fill="#fff" stroke="#1652C0" stroke-width="4" filter="url(#sh)"/>
+<g transform="translate(600 200) scale(1.1) translate(-600 -200)"><rect x="544" y="156" width="112" height="88" rx="12" fill="#23262B"/><text x="562" y="216" font-size="40" font-weight="700" font-family="DejaVu Sans Mono" fill="#fff">>_</text></g>
+<text x="600" y="92" font-size="28" font-weight="600" text-anchor="middle" fill="#23262B">PowerShell</text>
+<circle cx="1000" cy="200" r="86" fill="#fff" stroke="#1652C0" stroke-width="4" filter="url(#sh)"/>
+<g transform="translate(1000 200) scale(1.1) translate(-1000 -200)"><circle cx="978" cy="200" r="24" fill="none" stroke="#1652C0" stroke-width="7"/><path d="M1002 200 H1052 M1038 200 v18 M1024 200 v13" fill="none" stroke="#1652C0" stroke-width="7" stroke-linecap="round"/></g>
+<text x="1000" y="92" font-size="28" font-weight="600" text-anchor="middle" fill="#23262B">SSH</text>
+</svg>
