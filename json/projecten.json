@@ -1,0 +1,50 @@
+[
+    {
+        "titel": "Homelab",
+        "samenvatting": "Een virtueel bedrijfsnetwerk met Active Directory, DNS, DHCP en een firewall.",
+        "tools": "VMware, Windows Server 2025, pfSense, Linux",
+        "afbeelding": "images/homelab-thumbnail.png",
+        "alt": "Illustratie van het homelab: een firewall tussen het internet en zes virtuele machines",
+        "link": "project-homelab.html"
+    },
+    {
+        "titel": "Webwiz",
+        "samenvatting": "De gestructureerde bekabeling voor een kantoorverdieping met 24 werkplekken.",
+        "tools": "Cisco Packet Tracer",
+        "afbeelding": "images/webwiz-plattegrond.png",
+        "alt": "Plattegrond van het kantoor van Webwiz in Packet Tracer met alle wandcontactdozen en toestellen",
+        "link": "project-webwiz.html"
+    },
+    {
+        "titel": "P, mijn leerplatform",
+        "samenvatting": "Een eigen desktop-app die Digitap vervangt: één rustig overzicht van elk vak.",
+        "tools": "Tauri, Rust, Svelte, SQLite, Claude",
+        "afbeelding": "images/p-dashboard.png",
+        "alt": "Het dashboard van P met deadlines, het rooster van vandaag en een studiekalender",
+        "link": "project-leerplatform.html"
+    },
+    {
+        "titel": "Project 4",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "tools": "",
+        "afbeelding": "images/placeholder.png",
+        "alt": "",
+        "link": "project-4.html"
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "tools": "",
+        "afbeelding": "images/placeholder.png",
+        "alt": "",
+        "link": "project-5.html"
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "tools": "",
+        "afbeelding": "images/placeholder.png",
+        "alt": "",
+        "link": "project-6.html"
+    }
+]

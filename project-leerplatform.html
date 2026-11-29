@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P, mijn leerplatform - Adriaan Schyvens</title>
+    <meta
+      name="description"
+      content="P is mijn eigen desktop-app die het leerplatform Digitap vervangt: één rustig overzicht van elk vak, met deadlines, flashcards en wat ik echt begrijp. Gebouwd met Rust, Tauri en Claude."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="logofiles/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="logofiles/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="logofiles/apple-touch-icon.png" />
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/vergroot.js"></script>
+  </head>
+  <body class="bg-mywhite-light text-lg text-stone-800">
+    <a
+      href="#inhoud"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+      >Ga naar de inhoud</a
+    >
+    <div class="max-w-6xl mx-auto px-4">
+      <header
+        class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4"
+      >
+        <a
+          href="index.html"
+          class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+          ><svg
+            class="w-full"
+            viewBox="0 0 220 150"
+            role="img"
+            aria-label="Adriaan Schyvens, naar de startpagina"
+          >
+            <rect width="220" height="150" rx="16" fill="#0f52ba" />
+            <g>
+              <circle
+                cx="30"
+                cy="26"
+                r="7"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2.4"
+              />
+              <circle
+                cx="48"
+                cy="26"
+                r="7"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2.4"
+              />
+              <path
+                d="M36,25 Q39,22 42,25"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2.2"
+              />
+            </g>
+            <g fill="none" stroke="#f5f0e8" stroke-width="2">
+              <circle cx="138" cy="28" r="9" />
+              <ellipse cx="138" cy="28" rx="4" ry="9" />
+              <path d="M129,28 H147" />
+            </g>
+            <g>
+              <circle cx="168" cy="36" r="2" fill="#f5f0e8" />
+              <path
+                d="M163.8,31.8 A6,6 0 0 1 172.2,31.8 M160.2,28.2 A11,11 0 0 1 175.8,28.2 M156.7,24.7 A16,16 0 0 1 179.3,24.7"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </g>
+            <g>
+              <path
+                d="M198,18 L206.7,23 L206.7,33 L198,38 L189.3,33 L189.3,23 Z M198,28 L189.3,23 M198,28 L206.7,23 M198,28 V38"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </g>
+            <g>
+              <path
+                transform="translate(70.00,106) scale(0.0480,-0.0480)"
+                d="M43 0 229 730H371L558 0H448L404 185H197L153 0ZM217 275H383L333 485Q320 541 311.5 582Q303 623 300 639Q297 623 289 582Q281 541 267 486Z"
+                fill="#f5f0e8"
+              />
+              <circle cx="113.20" cy="101.00" r="7.00" fill="#f5f0e8" />
+              <circle cx="113.20" cy="101.00" r="4.80" fill="#4a1620" />
+              <path
+                transform="translate(127.60,106) scale(0.0480,-0.0480)"
+                d="M303 -10Q195 -10 130 47Q65 104 65 203H171Q171 148 207 116.5Q243 85 303 85Q362 85 396 117Q430 149 430 202Q430 242 408 272Q386 302 345 313L240 341Q166 361 123.5 414Q81 467 81 541Q81 601 107.5 645.5Q134 690 183 715Q232 740 297 740Q362 740 411.5 715Q461 690 488.5 645.5Q516 601 516 542H410Q410 589 378.5 617.5Q347 646 297 646Q247 646 216.5 617.5Q186 589 186 543Q186 506 206.5 481Q227 456 264 446L372 417Q448 397 492 339Q536 281 536 202Q536 137 507 89.5Q478 42 426 16Q374 -10 303 -10Z"
+                fill="#f5f0e8"
+              />
+            </g>
+            <rect x="70" y="52" width="0" height="62" fill="#0f52ba" />
+            <g>
+              <path
+                d="M28,62 L54,83 L28,104"
+                fill="none"
+                stroke="#f5f0e8"
+                stroke-width="17"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M28,62 L54,83 L28,104"
+                fill="none"
+                stroke="#4a1620"
+                stroke-width="11"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </g>
+            <rect
+              x="159.40"
+              y="100.00"
+              width="26.80"
+              height="7.01"
+              rx="2"
+              fill="#faf8f4"
+            />
+          </svg>
+        </a>
+
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+
+        <label
+          for="menu-knop"
+          class="cursor-pointer rounded-lg p-1 transition-colors hover:bg-stone-200/60 peer-checked:bg-myblue/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-myblue md:hidden"
+        >
+          <img
+            src="logofiles/menu-serverrack.svg"
+            alt="Menu"
+            width="48"
+            height="48"
+            class="size-12"
+          />
+        </label>
+
+        <nav
+          aria-label="Hoofdmenu"
+          class="hidden w-full text-base peer-checked:block md:block md:w-auto"
+        >
+          <ul class="flex flex-col md:flex-row md:gap-2">
+            <li>
+              <a
+                href="index.html"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Home</a
+              >
+            </li>
+            <li class="group relative">
+              <a
+                href="portfolio.html"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Portfolio</a
+              >
+              <ul
+                class="flex flex-col pl-4 md:absolute md:top-full md:left-0 md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-stone-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block"
+              >
+                <li>
+                  <a
+                    href="project-homelab.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Homelab</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-webwiz.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Webwiz</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-leerplatform.html"
+                    aria-current="page"
+                    class="block rounded-lg bg-myblue px-3 py-2 font-semibold text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Leerplatform</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-4.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 4</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-5.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 5</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-6.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 6</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="grid grid-cols-1 items-start gap-8 py-8 lg:grid-cols-4">
+        <main id="inhoud" class="flex flex-col gap-8 lg:col-span-3">
+          <section
+            class="flex flex-col items-center gap-3 rounded-lg bg-[url(../images/sfeerbeeld-02.jpg)] bg-cover bg-center bg-myblue/50 bg-blend-multiply px-6 py-12 text-center"
+          >
+            <h1
+              class="text-3xl font-semibold tracking-tight text-white md:text-5xl text-shadow-lg text-shadow-black/40"
+            >
+              P, mijn leerplatform
+            </h1>
+            <p
+              class="text-lg text-stone-100 text-shadow-lg text-shadow-black/40"
+            >
+              Een eigen desktop-app die Digitap vervangt voor mijn dagelijkse
+              studie: één rustig overzicht van elk vak.
+            </p>
+          </section>
+
+          <section class="grid grid-cols-1 gap-6">
+            <h2 class="text-2xl font-semibold md:text-3xl">Een eigen leerplatform naast Digitap</h2>
+            <p class="leading-relaxed">
+              Op Digitap, het leerplatform van AP, staat elk vak verspreid over
+              veel links, tabbladen, mappen en SharePoint-pagina's. Voor elke
+              les klik ik me een weg naar slides, oefeningen en deadlines, en
+              een wijziging van een lector mis je snel. Er is geen overzicht
+              over de vakken heen en geen gevoel van "waar sta ik". Daarom
+              bouwde ik P: één plek die me grip geeft op elk vak, voor de hele
+              opleiding.
+            </p>
+            <p class="leading-relaxed">
+              P meldt zich aan bij Digitap zoals de Moodle-app dat doet en haalt
+              elke paar uur alle vakken binnen. Een wijzigingslog toont wat er
+              nieuw of veranderd is sinds ik het laatst keek. Bestanden worden
+              gedownload, ook slides op SharePoint, en niets wordt stil
+              overgeslagen: elke fout komt in een toegangsrapport. Het dashboard
+              toont mijn studiereeks, deadlines, het lesrooster uit WebUntis en
+              een kalender van wanneer ik studeerde. "Focus next" rangschikt de
+              onderwerpen waar het gat in mijn begrip het grootst is. Daarvoor
+              tellen quizscores, testen en flashcards, niet de tijd die ik
+              erin stak. Verder zijn er flashcards met spaced repetition,
+              oefenquizzen die werken zoals op Digitap, en een synchronisatie
+              met Google Agenda.
+            </p>
+            <figure class="flex flex-col gap-2">
+              <button
+                type="button"
+                data-vergroot
+                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >
+                <img
+                  src="images/p-dashboard.png"
+                  width="1600"
+                  height="1000"
+                  alt="Het dashboard van P met tegels voor studiereeks, studietijd en flashcards, het rooster van vandaag, komende deadlines, een studiekalender en de lijst Focus next"
+                  class="w-full rounded-lg border border-stone-200"
+                />
+              </button>
+              <figcaption class="text-sm text-stone-600">
+                Het dashboard van P, met voorbeeldgegevens in plaats van echt
+                lesmateriaal.
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="grid grid-cols-1 gap-6">
+            <h2 class="text-2xl font-semibold md:text-3xl">Gebouwd met Rust, Tauri en Svelte</h2>
+            <p class="leading-relaxed">
+              P is een desktop-app in Tauri 2. Alle logica zit in een
+              bibliotheek in Rust: aanmelden, de Moodle-client, synchroniseren,
+              downloads, het rooster, flashcards en de agenda. Rust koos ik
+              deels om het te leren. De interface is gemaakt met Svelte,
+              TypeScript en Tailwind, en alles wordt bewaard in een
+              SQLite-database. Een kleine MCP-server laat Claude mijn
+              lesmateriaal lezen uit P. Zo maakt Claude flashcards en
+              oefenquizzen uit het echte cursusmateriaal en controleert het
+              mijn antwoorden. De app en de MCP-server zijn dunne lagen op
+              dezelfde kern, zodat een latere telefoon-app dezelfde code kan
+              gebruiken. Het geheel telt ongeveer 18.000 regels code.
+            </p>
+            <figure class="flex flex-col gap-2">
+              <button
+                type="button"
+                data-vergroot
+                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >
+                <img
+                  src="images/p-architectuur.svg"
+                  width="960"
+                  height="560"
+                  alt="Schema van P: Digitap, WebUntis en SharePoint leveren gegevens aan de Rust-kern, die met de SQLite-database, de Svelte-interface en de MCP-server voor Claude samenwerkt en Google Agenda bijwerkt"
+                  class="w-full rounded-lg border border-stone-200"
+                />
+              </button>
+              <figcaption class="text-sm text-stone-600">
+                De opbouw van P: van de bronnen bovenaan, via de kern, naar
+                mijn bestanden en Claude onderaan.
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+            <h2 class="text-2xl font-semibold md:text-3xl sm:col-span-2">
+              Screenshots van de app
+            </h2>
+            <figure class="flex flex-col gap-2">
+              <button
+                type="button"
+                data-vergroot
+                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >
+                <img
+                  src="images/p-cursuspagina.png"
+                  width="1600"
+                  height="1000"
+                  alt="De pagina van een vak met de vraag waar de les is, statistieken van het vak, het begrip per onderwerp en filters per soort materiaal"
+                  class="w-full rounded-lg border border-stone-200"
+                />
+              </button>
+              <figcaption class="text-sm text-stone-600">
+                Een vakpagina: alles per hoofdstuk, gegroepeerd per soort materiaal.
+              </figcaption>
+            </figure>
+            <figure class="flex flex-col gap-2">
+              <button
+                type="button"
+                data-vergroot
+                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >
+                <img
+                  src="images/p-nieuw-sinds.png"
+                  width="1600"
+                  height="1000"
+                  alt="Lijst Nieuw sinds de laatste keer met nieuwe, gewijzigde, bijgewerkte en vrijgegeven items per vak"
+                  class="w-full rounded-lg border border-stone-200"
+                />
+              </button>
+              <figcaption class="text-sm text-stone-600">
+                Nieuw sinds de laatste keer: wat een lector toevoegde of wijzigde.
+              </figcaption>
+            </figure>
+            <figure class="flex flex-col gap-2">
+              <button
+                type="button"
+                data-vergroot
+                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >
+                <img
+                  src="images/p-flashcard.png"
+                  width="1600"
+                  height="1000"
+                  alt="Een flashcard over sneltoetsen in bash met een tekstvak voor mijn antwoord en de knoppen Check with Claude en Show answer"
+                  class="w-full rounded-lg border border-stone-200"
+                />
+              </button>
+              <figcaption class="text-sm text-stone-600">
+                Een flashcard: Claude kan mijn antwoord controleren.
+              </figcaption>
+            </figure>
+            <figure class="flex flex-col gap-2">
+              <button
+                type="button"
+                data-vergroot
+                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >
+                <img
+                  src="images/p-toegangsrapport.png"
+                  width="1600"
+                  height="1000"
+                  alt="Het toegangsrapport met een SharePoint-bestand dat niet kon worden opgehaald en items die vergrendeld zijn, telkens met de reden"
+                  class="w-full rounded-lg border border-stone-200"
+                />
+              </button>
+              <figcaption class="text-sm text-stone-600">
+                Het toegangsrapport: niets wordt stil overgeslagen.
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+            <h2 class="text-2xl font-semibold md:text-3xl sm:col-span-2">
+              Het logo en startscherm van P
+            </h2>
+            <div class="flex flex-col gap-4">
+            <p class="leading-relaxed">
+              De naam is gewoon P. Het logo is een schreefletter in
+              bordeauxrood, dicht bij de Plantin-letter van Antwerpen. Ervoor
+              staat een punt die half blauw is, de kleur van mijn bril, en half
+              rood. Bij het opstarten valt mijn bril op de P en smelt hij samen
+              met de punt. Daarna verschijnt een citaat van de dag.
+            </p>
+            <img
+              src="images/p-logo-tile.svg"
+              width="512"
+              height="512"
+              alt="Het logo van P: een rode schreefletter P met een punt ervoor, half blauw en half rood"
+              class="w-full max-w-32"
+            />
+            </div>
+            <figure class="flex flex-col gap-2">
+              <video
+                controls
+                muted
+                playsinline
+                preload="none"
+                poster="images/p-startscherm.jpg"
+                width="960"
+                height="600"
+                class="w-full rounded-lg border border-stone-200"
+              >
+                <source src="images/p-startscherm.mp4" type="video/mp4" />
+              </video>
+              <figcaption class="text-sm text-stone-600">
+                Het startscherm van P, ongeveer vijf seconden.
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="flex flex-col gap-4">
+            <h2 class="text-2xl font-semibold md:text-3xl">Programmeren met Claude als AI-partner</h2>
+            <p class="leading-relaxed">
+              Ik bouwde P samen met Claude als programmeerpartner. Ik besliste
+              wat de app moest doen en hoe ze eruitziet, schreef de taken,
+              testte alles op mijn laptop en beoordeelde het resultaat. Claude
+              schreef het meeste van de code. Het riskantste deel testte ik
+              eerst: de aanmelding loopt via Microsoft en Defender for Cloud
+              Apps voor ze terugkomt bij Moodle. Onderweg loste ik ook
+              praktische problemen op. Moodle verandert zijn HTML tussen twee
+              aanvragen, dus vergelijkt P alleen de zichtbare tekst om
+              wijzigingen te vinden.
+            </p>
+            <p class="leading-relaxed">
+              De volgende stap is een versie voor mijn iPhone, met mijn laptop
+              als server. P is een persoonlijk project en staat los van AP. Het
+              lesmateriaal is van AP en de lectoren, daarom gebruik ik de app
+              alleen zelf.
+            </p>
+          </section>
+          <p>
+            <a
+              href="portfolio.html"
+              class="rounded-lg text-myblue underline hover:text-myblue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              >Terug naar het portfolio</a
+            >
+          </p>
+        </main>
+
+        <aside
+          class="grid grid-cols-1 gap-4 border-t border-stone-200 pt-8 sm:grid-cols-3 lg:grid-cols-1 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8"
+        >
+          <img
+            src="images/p-sidebar.png"
+            width="800"
+            height="450"
+            alt="Illustratie van een student aan een bureau met een laptop die een overzicht met een kalender toont, met een stapel losse papieren aan de ene kant en geordende mappen aan de andere"
+            class="aspect-video w-full rounded-lg object-cover"
+          />
+          <div
+            class="flex flex-col gap-2 leading-relaxed sm:col-span-2 lg:col-span-1"
+          >
+            <h2 class="text-xl font-semibold">Over dit project</h2>
+            <p>Gebruikte tools</p>
+            <ul class="flex flex-col gap-2 text-myblue-800">
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Tauri 2
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Rust
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Svelte 5 en TypeScript
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Tailwind CSS 4
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                SQLite
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+
+                Claude en Claude Code
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+      <footer
+        class="flex flex-col gap-2 border-t border-stone-200 py-6 text-sm text-stone-600 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <p>&copy; 2026 Adriaan Schyvens</p>
+        <img
+          src="logofiles/logo-naam.svg"
+          alt=""
+          width="220"
+          height="150"
+          class="w-24"
+        />
+      </footer>
+    </div>
+    <dialog
+      id="vergroting"
+      class="m-auto max-h-[95vh] max-w-[95vw] rounded-lg bg-white p-3 backdrop:bg-black/70"
+    >
+      <div class="flex flex-col items-end gap-2">
+        <button
+          id="vergroting-sluit"
+          type="button"
+          class="rounded-lg bg-myblue px-3 py-1 text-base text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+        >
+          Sluiten
+        </button>
+        <img
+          id="vergroting-foto"
+          src="images/placeholder.png"
+          alt=""
+          class="max-h-[85vh] max-w-[90vw] w-auto rounded-lg"
+        />
+      </div>
+    </dialog>
+  </body>
+</html>

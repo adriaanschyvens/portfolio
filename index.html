@@ -19,6 +19,8 @@
     <link rel="icon" href="logofiles/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="logofiles/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="logofiles/apple-touch-icon.png" />
+    <script defer src="js/kwetsbaarheden.js"></script>
+    <script defer src="js/menu.js"></script>
   </head>
   <body class="bg-mywhite-light text-lg text-stone-800">
     <a
@@ -30,7 +32,9 @@
       <header
         class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4"
       >
-        <a href="index.html" class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+        <a
+          href="index.html"
+          class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
           ><svg
             class="w-full"
             viewBox="0 0 220 150"
@@ -62,11 +66,7 @@
                 stroke-width="2.2"
               />
             </g>
-            <g
-              fill="none"
-              stroke="#f5f0e8"
-              stroke-width="2"
-            >
+            <g fill="none" stroke="#f5f0e8" stroke-width="2">
               <circle cx="138" cy="28" r="9" />
               <ellipse cx="138" cy="28" rx="4" ry="9" />
               <path d="M129,28 H147" />
@@ -104,13 +104,7 @@
                 fill="#f5f0e8"
               />
             </g>
-            <rect
-              x="70"
-              y="52"
-              width="0"
-              height="62"
-              fill="#0f52ba"
-            />
+            <rect x="70" y="52" width="0" height="62" fill="#0f52ba" />
             <g>
               <path
                 d="M28,62 L54,83 L28,104"
@@ -164,19 +158,58 @@
                 >Home</a
               >
             </li>
-            <li>
+            <li class="group relative">
               <a
                 href="portfolio.html"
                 class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
                 >Portfolio</a
               >
-            </li>
-            <li>
-              <a
-                href="project.html"
-                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >Project</a
+              <ul
+                class="flex flex-col pl-4 md:absolute md:top-full md:left-0 md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-stone-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block"
               >
+                <li>
+                  <a
+                    href="project-homelab.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Homelab</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-webwiz.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Webwiz</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-leerplatform.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Leerplatform</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-4.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 4</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-5.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 5</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-6.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 6</a
+                  >
+                </li>
+              </ul>
             </li>
             <li>
               <a
@@ -281,6 +314,29 @@
               />
             </div>
           </section>
+          <section class="flex flex-col gap-4">
+            <h2 class="text-2xl font-semibold md:text-3xl">
+              Actueel: misbruikte kwetsbaarheden
+            </h2>
+            <p class="max-w-2xl leading-relaxed">
+              Als systeembeheerder moet je weten welke lekken aanvallers nu echt
+              gebruiken. Dit zijn de zes nieuwste kwetsbaarheden (CVE's) die het
+              Amerikaanse CISA heeft toegevoegd aan zijn lijst van actief
+              misbruikte lekken.
+            </p>
+            <p id="melding" role="status" class="text-stone-700">
+              Kwetsbaarheden laden…
+            </p>
+            <div id="lijst" class="grid grid-cols-1 gap-4 sm:grid-cols-2"></div>
+            <p class="text-sm text-stone-600">
+              Bron:
+              <a
+                href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                >CISA Known Exploited Vulnerabilities Catalog</a
+              >
+            </p>
+          </section>
         </main>
 
         <aside
@@ -298,18 +354,18 @@
           >
             <h2 class="text-xl font-semibold">
               <a
-                href="project.html"
+                href="project-homelab.html"
                 class="hover:text-myblue hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
                 >Homelab</a
               >
             </h2>
             <p>
-              Op mijn laptop bouw ik een klein bedrijfsnetwerk na in VMware.
-              Een Windows Server-domeincontroller regelt Active Directory, DNS
-              en DHCP, en een pfSense-firewall verbindt alles met het internet.
+              Op mijn laptop bouw ik een klein bedrijfsnetwerk na in VMware. Een
+              Windows Server-domeincontroller regelt Active Directory, DNS en
+              DHCP, en een pfSense-firewall verbindt alles met het internet.
             </p>
             <a
-              href="project.html"
+              href="project-homelab.html"
               class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
               >Lees meer over dit project</a
             >
@@ -330,5 +386,21 @@
         />
       </footer>
     </div>
+    <template id="sjabloon">
+      <article
+        class="flex flex-col gap-2 rounded-lg border border-stone-200 bg-white p-4"
+      >
+        <p class="flex flex-wrap items-center justify-between gap-2">
+          <span data-veld="cve" class="font-semibold text-myblue"></span>
+          <span data-veld="datum" class="text-sm text-stone-600"></span>
+        </p>
+        <h3 data-veld="naam" class="font-semibold"></h3>
+        <p class="text-sm text-stone-700">
+          Product: <span data-veld="product"></span>
+        </p>
+        <p data-veld="beschrijving" class="text-sm leading-relaxed"></p>
+        <p data-veld="ransomware" class="text-sm font-semibold text-myred"></p>
+      </article>
+    </template>
   </body>
 </html>

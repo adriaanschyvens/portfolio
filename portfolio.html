@@ -19,6 +19,8 @@
     <link rel="icon" href="logofiles/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="logofiles/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="logofiles/apple-touch-icon.png" />
+    <script defer src="js/portfolio.js"></script>
+    <script defer src="js/menu.js"></script>
   </head>
   <body class="bg-mywhite-light text-lg text-stone-800">
     <a
@@ -30,7 +32,9 @@
       <header
         class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4"
       >
-        <a href="index.html" class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+        <a
+          href="index.html"
+          class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
           ><svg
             class="w-full"
             viewBox="0 0 220 150"
@@ -62,11 +66,7 @@
                 stroke-width="2.2"
               />
             </g>
-            <g
-              fill="none"
-              stroke="#f5f0e8"
-              stroke-width="2"
-            >
+            <g fill="none" stroke="#f5f0e8" stroke-width="2">
               <circle cx="138" cy="28" r="9" />
               <ellipse cx="138" cy="28" rx="4" ry="9" />
               <path d="M129,28 H147" />
@@ -104,13 +104,7 @@
                 fill="#f5f0e8"
               />
             </g>
-            <rect
-              x="70"
-              y="52"
-              width="0"
-              height="62"
-              fill="#0f52ba"
-            />
+            <rect x="70" y="52" width="0" height="62" fill="#0f52ba" />
             <g>
               <path
                 d="M28,62 L54,83 L28,104"
@@ -166,20 +160,59 @@
                 >Home</a
               >
             </li>
-            <li>
+            <li class="group relative">
               <a
                 href="portfolio.html"
                 aria-current="page"
                 class="block rounded-lg bg-myblue px-3 py-2 font-semibold text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
                 >Portfolio</a
               >
-            </li>
-            <li>
-              <a
-                href="project.html"
-                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >Project</a
+              <ul
+                class="flex flex-col pl-4 md:absolute md:top-full md:left-0 md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-stone-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block"
               >
+                <li>
+                  <a
+                    href="project-homelab.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Homelab</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-webwiz.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Webwiz</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-leerplatform.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Leerplatform</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-4.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 4</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-5.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 5</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-6.html"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    >Project 6</a
+                  >
+                </li>
+              </ul>
             </li>
             <li>
               <a
@@ -217,98 +250,10 @@
             <p class="max-w-2xl leading-relaxed">
               Voorlopige tekst over de projecten.
             </p>
-            <div class="grid grid-cols-2 gap-6 md:grid-cols-3">
-              <article>
-                <a
-                  href="project.html"
-                  class="flex flex-col gap-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >
-                  <img
-                    src="images/homelab-thumbnail.png"
-                    width="1920"
-                    height="1080"
-                    alt="Illustratie van het homelab: een firewall tussen het internet en zes virtuele machines"
-                    class="aspect-video w-full rounded-lg object-cover"
-                  />
-                  <h3 class="font-semibold">Homelab</h3>
-                </a>
-              </article>
-              <article>
-                <a
-                  href="project.html"
-                  class="flex flex-col gap-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >
-                  <img
-                    src="images/placeholder.png"
-                    width="678"
-                    height="452"
-                    alt="Voorlopige afbeelding van project 2"
-                    class="aspect-video w-full rounded-lg object-cover"
-                  />
-                  <h3 class="font-semibold">Project 2</h3>
-                </a>
-              </article>
-              <article>
-                <a
-                  href="project.html"
-                  class="flex flex-col gap-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >
-                  <img
-                    src="images/placeholder.png"
-                    width="678"
-                    height="452"
-                    alt="Voorlopige afbeelding van project 3"
-                    class="aspect-video w-full rounded-lg object-cover"
-                  />
-                  <h3 class="font-semibold">Project 3</h3>
-                </a>
-              </article>
-              <article>
-                <a
-                  href="project.html"
-                  class="flex flex-col gap-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >
-                  <img
-                    src="images/placeholder.png"
-                    width="678"
-                    height="452"
-                    alt="Voorlopige afbeelding van project 4"
-                    class="aspect-video w-full rounded-lg object-cover"
-                  />
-                  <h3 class="font-semibold">Project 4</h3>
-                </a>
-              </article>
-              <article>
-                <a
-                  href="project.html"
-                  class="flex flex-col gap-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >
-                  <img
-                    src="images/placeholder.png"
-                    width="678"
-                    height="452"
-                    alt="Voorlopige afbeelding van project 5"
-                    class="aspect-video w-full rounded-lg object-cover"
-                  />
-                  <h3 class="font-semibold">Project 5</h3>
-                </a>
-              </article>
-              <article>
-                <a
-                  href="project.html"
-                  class="flex flex-col gap-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
-                >
-                  <img
-                    src="images/placeholder.png"
-                    width="678"
-                    height="452"
-                    alt="Voorlopige afbeelding van project 6"
-                    class="aspect-video w-full rounded-lg object-cover"
-                  />
-                  <h3 class="font-semibold">Project 6</h3>
-                </a>
-              </article>
-            </div>
+            <p id="melding" role="status" class="text-stone-700">
+              Projecten laden…
+            </p>
+            <div id="lijst" class="grid grid-cols-2 gap-6 md:grid-cols-3"></div>
           </section>
         </main>
 
@@ -345,5 +290,26 @@
         />
       </footer>
     </div>
+    <template id="sjabloon">
+      <article>
+        <a
+          data-veld="link"
+          href="#"
+          class="flex flex-col gap-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+        >
+          <img
+            data-veld="afbeelding"
+            src="images/placeholder.png"
+            width="1920"
+            height="1080"
+            alt=""
+            class="aspect-video w-full rounded-lg object-cover"
+          />
+          <h3 data-veld="titel" class="font-semibold"></h3>
+          <p data-veld="samenvatting" class="text-base text-stone-700"></p>
+          <p data-veld="tools" class="text-sm text-stone-500"></p>
+        </a>
+      </article>
+    </template>
   </body>
 </html>
