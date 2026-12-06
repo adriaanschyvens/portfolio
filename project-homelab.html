@@ -14,27 +14,32 @@
       href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
       rel="stylesheet"
     />
+    <script src="js/dark-init.js"></script>
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" href="logofiles/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="logofiles/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="logofiles/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0f52ba" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c3f90" media="(prefers-color-scheme: dark)" />
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
     <script defer src="js/vergroot.js"></script>
   </head>
-  <body class="bg-mywhite-light text-lg text-stone-800">
+  <body class="bg-mywhite-light text-lg text-stone-800 dark:bg-stone-900 dark:text-stone-100">
     <a
       href="#inhoud"
-      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus:bg-stone-800 dark:focus-visible:outline-blue-300"
       >Ga naar de inhoud</a
     >
     <div class="max-w-6xl mx-auto px-4">
       <header
-        class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4"
+        class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4 dark:border-stone-700"
       >
         <a
           href="index.html"
-          class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+          class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
           ><svg
             class="w-full"
             viewBox="0 0 220 150"
@@ -134,11 +139,18 @@
           </svg>
         </a>
 
+        <button
+          type="button"
+          id="modus-knop"
+          class="ml-auto rounded-lg border border-stone-200 px-3 py-2 text-sm text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue md:order-last md:ml-0 dark:border-stone-700 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
+        >
+          Donkere modus
+        </button>
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
 
         <label
           for="menu-knop"
-          class="cursor-pointer rounded-lg p-1 transition-colors hover:bg-stone-200/60 peer-checked:bg-myblue/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-myblue md:hidden"
+          class="cursor-pointer rounded-lg p-1 transition-colors hover:bg-stone-200/60 peer-checked:bg-myblue/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-myblue md:hidden dark:hover:bg-stone-700/60 dark:peer-checked:bg-blue-300/10 dark:peer-focus-visible:outline-blue-300"
         >
           <img
             src="logofiles/menu-serverrack.svg"
@@ -151,65 +163,65 @@
 
         <nav
           aria-label="Hoofdmenu"
-          class="hidden w-full text-base peer-checked:block md:block md:w-auto"
+          class="hidden w-full text-base peer-checked:block md:ml-auto md:block md:w-auto"
         >
           <ul class="flex flex-col md:flex-row md:gap-2">
             <li>
               <a
                 href="index.html"
-                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                 >Home</a
               >
             </li>
             <li class="group relative">
               <a
                 href="portfolio.html"
-                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                 >Portfolio</a
               >
               <ul
-                class="flex flex-col pl-4 md:absolute md:top-full md:left-0 md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-stone-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block"
+                class="flex flex-col pl-4 md:absolute md:top-full md:left-0 md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-stone-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block dark:md:border-stone-700 dark:md:bg-stone-800"
               >
                 <li>
                   <a
                     href="project-homelab.html"
                     aria-current="page"
-                    class="block rounded-lg bg-myblue px-3 py-2 font-semibold text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    class="block rounded-lg bg-myblue px-3 py-2 font-semibold text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
                     >Homelab</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-webwiz.html"
-                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                     >Webwiz</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-leerplatform.html"
-                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                     >Leerplatform</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-4.html"
-                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                     >Project 4</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-5.html"
-                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                     >Project 5</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-6.html"
-                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                    class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                     >Project 6</a
                   >
                 </li>
@@ -218,7 +230,7 @@
             <li>
               <a
                 href="contact.html"
-                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+                class="block rounded-lg px-3 py-2 text-stone-700 hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
                 >Contact</a
               >
             </li>
@@ -229,7 +241,7 @@
       <div class="grid grid-cols-1 items-start gap-8 py-8 lg:grid-cols-4">
         <main id="inhoud" class="flex flex-col gap-8 lg:col-span-3">
           <section
-            class="flex flex-col items-center gap-3 rounded-lg bg-[url(../images/sfeerbeeld-02.jpg)] bg-cover bg-center bg-myblue/50 bg-blend-multiply px-6 py-12 text-center"
+            class="flex flex-col items-center gap-3 rounded-lg bg-[url(../images/sfeerbeeld-02.webp)] bg-cover bg-center bg-myblue/50 bg-blend-multiply px-6 py-12 text-center"
           >
             <h1
               class="text-3xl font-semibold tracking-tight text-white md:text-5xl text-shadow-lg text-shadow-black/40"
@@ -264,44 +276,86 @@
               klaar. Elk krijgt een eigen rol, van webdiensten tot monitoring
               en back-ups.
             </p>
-            <figure class="flex flex-col gap-2">
-              <button
-                type="button"
-                data-vergroot
-                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+            <div class="flex flex-col gap-3 sm:col-span-2">
+            <div
+              tabindex="0"
+              role="region"
+              aria-label="Afbeeldingen van het homelab"
+              class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-stone-200 motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:border-stone-700 dark:focus-visible:outline-blue-300"
+            >
+              <figure id="dia-1" class="flex w-full shrink-0 snap-center flex-col gap-2">
+                <button
+                  type="button"
+                  data-vergroot
+                  class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+                >
+                  <img
+                    src="images/homelab-netwerkschema.webp"
+                    width="1536"
+                    height="864"
+                    alt="Netwerkschema met de pfSense-firewall, DC01 en de andere virtuele machines op het labnetwerk 10.10.10.0/24"
+                    class="aspect-video w-full rounded-t-lg object-cover"
+                  />
+                </button>
+                <figcaption class="px-3 pb-3 text-sm text-stone-600 dark:text-stone-400">
+                  Dia 1 van 3: alle machines in het domein homelab.lan, achter de pfSense-firewall.
+                </figcaption>
+              </figure>
+              <figure id="dia-2" class="flex w-full shrink-0 snap-center flex-col gap-2">
+                <button
+                  type="button"
+                  data-vergroot
+                  class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+                >
+                  <img
+                    src="images/homelab-dhcp-scope.webp"
+                    width="1536"
+                    height="864"
+                    alt="IP-plan met vaste adressen voor de servers en een DHCP-pool van .100 tot .200 voor de clients" loading="lazy"
+                    class="aspect-video w-full rounded-t-lg object-cover"
+                  />
+                </button>
+                <figcaption class="px-3 pb-3 text-sm text-stone-600 dark:text-stone-400">
+                  Dia 2 van 3: de DHCP-scope “Lab” op DC01 deelt adressen uit van 10.10.10.100 tot .200.
+                </figcaption>
+              </figure>
+              <figure id="dia-3" class="flex w-full shrink-0 snap-center flex-col gap-2">
+                <button
+                  type="button"
+                  data-vergroot
+                  class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+                >
+                  <img
+                    src="images/homelab-tools.webp"
+                    width="1536"
+                    height="864"
+                    alt="Schema van de beheertools: PowerShell en SSH naar Windows Server en Linux, met pfSense ertussen in VMware" loading="lazy"
+                    class="aspect-video w-full rounded-t-lg object-cover"
+                  />
+                </button>
+                <figcaption class="px-3 pb-3 text-sm text-stone-600 dark:text-stone-400">
+                  Dia 3 van 3: ik beheer Windows Server met PowerShell en de Linux-machines via SSH.
+                </figcaption>
+              </figure>
+            </div>
+            <nav aria-label="Kies een afbeelding" class="flex justify-center gap-2">
+              <a
+                href="#dia-1"
+                class="flex size-10 items-center justify-center rounded-full bg-stone-200 text-stone-800 hover:bg-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:bg-stone-700 dark:text-stone-100 dark:hover:bg-stone-600 dark:focus-visible:outline-blue-300"
+                ><span class="sr-only">Dia </span>1</a
               >
-                <img
-                  src="images/homelab-netwerkschema.png"
-                  width="2400"
-                  height="1350"
-                  alt="Netwerkschema met de pfSense-firewall, DC01 en de andere virtuele machines op het labnetwerk 10.10.10.0/24"
-                  class="aspect-video w-full rounded-lg object-cover"
-                />
-              </button>
-              <figcaption class="text-sm text-stone-600">
-                Netwerkschema van het homelab: alle machines in het domein
-                homelab.lan, achter de pfSense-firewall.
-              </figcaption>
-            </figure>
-            <figure class="flex flex-col gap-2">
-              <button
-                type="button"
-                data-vergroot
-                class="cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              <a
+                href="#dia-2"
+                class="flex size-10 items-center justify-center rounded-full bg-stone-200 text-stone-800 hover:bg-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:bg-stone-700 dark:text-stone-100 dark:hover:bg-stone-600 dark:focus-visible:outline-blue-300"
+                ><span class="sr-only">Dia </span>2</a
               >
-                <img
-                  src="images/homelab-dhcp-scope.png"
-                  width="2400"
-                  height="1350"
-                  alt="IP-plan met vaste adressen voor de servers en een DHCP-pool van .100 tot .200 voor de clients"
-                  class="aspect-video w-full rounded-lg object-cover"
-                />
-              </button>
-              <figcaption class="text-sm text-stone-600">
-                De DHCP-scope “Lab” op DC01 deelt adressen uit van
-                10.10.10.100 tot .200.
-              </figcaption>
-            </figure>
+              <a
+                href="#dia-3"
+                class="flex size-10 items-center justify-center rounded-full bg-stone-200 text-stone-800 hover:bg-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:bg-stone-700 dark:text-stone-100 dark:hover:bg-stone-600 dark:focus-visible:outline-blue-300"
+                ><span class="sr-only">Dia </span>3</a
+              >
+            </nav>
+            </div>
           </section>
           <section class="flex flex-col gap-4">
             <h2 class="text-2xl font-semibold md:text-3xl">Stap voor stap opgebouwd, van IP-plan tot domein</h2>
@@ -324,17 +378,17 @@
           <p>
             <a
               href="portfolio.html"
-              class="rounded-lg text-myblue underline hover:text-myblue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+              class="rounded-lg text-myblue underline hover:text-myblue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-blue-300 dark:hover:text-blue-200 dark:focus-visible:outline-blue-300"
               >Terug naar het portfolio</a
             >
           </p>
         </main>
 
         <aside
-          class="grid grid-cols-1 gap-4 border-t border-stone-200 pt-8 sm:grid-cols-3 lg:grid-cols-1 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8"
+          class="grid grid-cols-1 gap-4 border-t border-stone-200 pt-8 sm:grid-cols-3 lg:grid-cols-1 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8 dark:border-stone-700"
         >
           <img
-            src="images/homelab-sidebar.png"
+            src="images/homelab-sidebar.webp"
             width="800"
             height="450"
             alt="Illustratie van een systeembeheerder met een laptop naast een serverrack"
@@ -345,7 +399,7 @@
           >
             <h2 class="text-xl font-semibold">Over dit project</h2>
             <p>Gebruikte tools</p>
-            <ul class="flex flex-col gap-2 text-myblue-800">
+            <ul class="flex flex-col gap-2 text-myblue-800 dark:text-blue-200">
               <li class="flex items-center gap-2">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -355,7 +409,7 @@
                   stroke-width="2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50 dark:text-blue-300"
                   aria-hidden="true"
                 >
                   <path d="M20 6 9 17l-5-5" />
@@ -372,7 +426,7 @@
                   stroke-width="2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50 dark:text-blue-300"
                   aria-hidden="true"
                 >
                   <path d="M20 6 9 17l-5-5" />
@@ -389,7 +443,7 @@
                   stroke-width="2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50 dark:text-blue-300"
                   aria-hidden="true"
                 >
                   <path d="M20 6 9 17l-5-5" />
@@ -406,7 +460,7 @@
                   stroke-width="2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50 dark:text-blue-300"
                   aria-hidden="true"
                 >
                   <path d="M20 6 9 17l-5-5" />
@@ -423,7 +477,7 @@
                   stroke-width="2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50"
+                  class="size-5 text-myblue drop-shadow-sm drop-shadow-black/50 dark:text-blue-300"
                   aria-hidden="true"
                 >
                   <path d="M20 6 9 17l-5-5" />
@@ -436,9 +490,9 @@
         </aside>
       </div>
       <footer
-        class="flex flex-col gap-2 border-t border-stone-200 py-6 text-sm text-stone-600 sm:flex-row sm:items-center sm:justify-between"
+        class="flex flex-col gap-2 border-t border-stone-200 py-6 text-sm text-stone-600 sm:flex-row sm:items-center sm:justify-between dark:border-stone-700 dark:text-stone-400"
       >
-        <p>&copy; 2026 Adriaan Schyvens</p>
+        <p>&copy; <span data-jaar>2026</span> Adriaan Schyvens</p>
         <img
           src="logofiles/logo-naam.svg"
           alt=""
@@ -450,19 +504,21 @@
     </div>
     <dialog
       id="vergroting"
-      class="m-auto max-h-[95vh] max-w-[95vw] rounded-lg bg-white p-3 backdrop:bg-black/70"
+      class="m-auto max-h-[95vh] max-w-[95vw] rounded-lg bg-white p-3 backdrop:bg-black/70 dark:bg-stone-800"
     >
       <div class="flex flex-col items-end gap-2">
         <button
           id="vergroting-sluit"
           type="button"
-          class="rounded-lg bg-myblue px-3 py-1 text-base text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue"
+          class="rounded-lg bg-myblue px-3 py-1 text-base text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
         >
           Sluiten
         </button>
         <img
           id="vergroting-foto"
           src="images/placeholder.png"
+          width="678"
+          height="452"
           alt=""
           class="max-h-[85vh] max-w-[90vw] w-auto rounded-lg"
         />

@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --color-myblue: #0f52ba;
@@ -9,4 +10,9 @@
   --color-mywhite-light: #faf8f4;
   --color-mywhite-medlight: #f8f4ee;
   --font-sans: "Source Sans 3", sans-serif;
+}
+
+@layer base {
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
 }

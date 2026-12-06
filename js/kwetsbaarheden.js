@@ -22,7 +22,6 @@ fetch("https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_v
             kaartje.querySelector('[data-veld="cve"]').textContent = lek.cveID;
             kaartje.querySelector('[data-veld="datum"]').textContent = "Toegevoegd op " + lek.dateAdded;
             kaartje.querySelector('[data-veld="naam"]').textContent = lek.vulnerabilityName;
-            kaartje.querySelector('[data-veld="product"]').textContent = lek.vendorProject + " " + lek.product;
             kaartje.querySelector('[data-veld="beschrijving"]').textContent = lek.shortDescription;
             const ransomware = kaartje.querySelector('[data-veld="ransomware"]');
             if (lek.knownRansomwareCampaignUse === "Known") {
