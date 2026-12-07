@@ -369,11 +369,13 @@
               Velden met een <span class="text-red-700 dark:text-red-300">*</span> zijn verplicht.
             </p>
             <form
-              name="contact"
+              action="https://api.web3forms.com/submit"
               method="POST"
-              data-netlify="true"
               class="grid max-w-2xl grid-cols-1 gap-4 md:grid-cols-2"
             >
+              <input type="hidden" name="access_key" value="89e8b863-f33e-4a2a-ae3c-47005c0d97ed" />
+              <input type="hidden" name="subject" value="Nieuw bericht via mijn portfolio" />
+              <input type="checkbox" name="botcheck" class="hidden" />
               <p>
                 <label for="naam" class="block font-medium"
                   >naam <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label

@@ -1,0 +1,13 @@
+.git
+.gitignore
+.assetsignore
+.vscode
+.wrangler
+.DS_Store
+Thumbs.db
+node_modules
+_to_delete
+package.json
+package-lock.json
+wrangler.jsonc
+css/input.css
