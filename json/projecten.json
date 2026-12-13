@@ -16,35 +16,35 @@
         "link": "project-webwiz.html"
     },
     {
-        "titel": "P, mijn leerplatform",
+        "titel": "Leerplatform",
         "samenvatting": "Een eigen desktop-app die Digitap vervangt: één rustig overzicht van elk vak.",
         "tools": "Tauri, Rust, Svelte, SQLite, Claude",
         "afbeelding": "images/p-dashboard-kaart.webp",
-        "alt": "Het dashboard van P met deadlines, het rooster van vandaag en een studiekalender",
+        "alt": "Het dashboard van het leerplatform met deadlines, het rooster van vandaag en een studiekalender",
         "link": "project-leerplatform.html"
     },
     {
-        "titel": "Cybersecurity (in voorbereiding)",
-        "samenvatting": "Vooruitblik op netwerkbeveiliging, TLS/SSH, WAF, SIEM, Windows IAM-hardening en pakketanalyse.",
+        "titel": "Cybersec",
+        "samenvatting": "Toekomstig project: netwerkbeveiliging, TLS/SSH, WAF, SIEM, Windows IAM-hardening en pakketanalyse.",
         "tools": "Wireshark, PingCastle, Windows Server, Linux",
-        "afbeelding": "images/placeholder.png",
-        "alt": "Voorlopige afbeelding voor het aankomende cybersecurityproject",
+        "afbeelding": "images/cybersec-thumbnail.webp",
+        "alt": "Illustratie van een firewall-poort en schild met hangslot die serverracks beschermen",
         "link": "project-4.html"
     },
     {
-        "titel": "Mobiele app leerplatform (in voorbereiding)",
-        "samenvatting": "De smartphonekant van het leerplatform: een studiefeed met korte vragen, audio en flashcards voor onderweg.",
+        "titel": "Leerplatform app",
+        "samenvatting": "Toekomstig project: de smartphone-app van het leerplatform met een studiefeed, audio en flashcards.",
         "tools": "Svelte, TypeScript, AES-256-GCM",
-        "afbeelding": "images/placeholder.png",
-        "alt": "Voorlopige afbeelding van de studiefeed op smartphone",
+        "afbeelding": "images/leerplatform-app-thumbnail.webp",
+        "alt": "Illustratie van een smartphone met studiefeed, audio en flashcards die synchroniseert met een laptop",
         "link": "project-5.html"
     },
     {
-        "titel": "Ethernet-interpreter & netwerkdriver",
+        "titel": "Ethernet-interpreter",
         "samenvatting": "Toekomstig project: nullen en enen op een netwerkinterface uitlezen als driver voor de hogere netwerklagen.",
         "tools": "Ethernet, netwerkstack",
-        "afbeelding": "images/placeholder.png",
-        "alt": "Voorlopige afbeelding voor het uitlezen van Ethernet-frames",
+        "afbeelding": "images/ethernet-thumbnail.webp",
+        "alt": "Illustratie van binaire pulsen die een RJ45-poort binnenkomen en naar netwerklagen gaan",
         "link": "project-6.html"
     }
 ]
