@@ -294,11 +294,11 @@
             </p>
           </section>
 
-          <section class="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            <h2 class="text-2xl font-semibold md:text-3xl sm:col-span-2">
+          <section class="grid grid-cols-1 items-start gap-6 md:grid-cols-5">
+            <h2 class="text-2xl font-semibold md:col-span-5 md:text-3xl">
               Gestructureerde bekabeling voor 24 werkplekken
             </h2>
-            <p class="leading-relaxed sm:col-span-2">
+            <p class="leading-relaxed md:col-span-2">
               Webwiz is een bedrijf met 24 medewerkers op één verdieping. Voor
               die verdieping ontwierp ik het volledige netwerk, eerst in Cisco
               Packet Tracer en daarna op papier zoals een installateur het
@@ -311,7 +311,7 @@
               staan drie patchpanelen, drie Cisco Catalyst 1300-switches, een
               router, twee servers en een UPS.
             </p>
-            <figure class="flex flex-col gap-2">
+            <figure class="flex flex-col gap-2 md:col-span-3">
               <button
                 type="button"
                 data-vergroot
@@ -330,7 +330,36 @@
                 kabelroutes.
               </figcaption>
             </figure>
-            <figure class="flex flex-col gap-2">
+          </section>
+
+          <section class="grid grid-cols-1 items-start gap-6 md:grid-cols-3">
+            <h2 class="text-2xl font-semibold md:col-span-3 md:text-3xl">
+              Van Packet Tracer tot patchplan en aankooplijst
+            </h2>
+            <div class="flex flex-col gap-4 md:col-span-2">
+              <p class="leading-relaxed">
+                Ik begon met de uitgangspunten: hoeveel werkplekken, printers en
+                access points er zijn en hoeveel reserve nodig is. Daarna tekende
+                ik de verdieping in Packet Tracer en mat ik er de kabellengtes
+                op. De langste kabel is 78,45 m, onder de grens van 90 m voor
+                Cat6. Vervolgens maakte ik een patchplan in Excel. Elke rij is
+                één poort, van wandcontactdoos over patchpaneel tot switchpoort,
+                met een vaste kleur per toestel: blauw voor een pc, geel voor een
+                telefoon, groen voor een printer en rood voor een access point.
+                In de racklayout staat elk toestel op zijn eigen U, met
+                kabelmanagement tussen elk patchpaneel en zijn switch. De twee
+                werkplekswitches zijn met glasvezel verbonden met de switch van
+                de servers en de router.
+              </p>
+              <p class="leading-relaxed">
+                Tot slot maakte ik een aankooplijst met echte producten uit
+                webshops, van switches en kabelrollen tot labeltape. De
+                aantallen rekenen mee met de uitgangspunten, en een overzicht
+                controleert of alles uit het patchplan ook gekocht is. Het geheel
+                kost ongeveer 11.000 euro inclusief btw.
+              </p>
+            </div>
+            <figure class="flex flex-col items-center gap-2 md:col-span-1">
               <button
                 type="button"
                 data-vergroot
@@ -344,35 +373,10 @@
                   class="mx-auto max-h-96 w-auto rounded-lg"
                 />
               </button>
-              <figcaption class="text-sm text-stone-600 dark:text-stone-400">
+              <figcaption class="text-center text-sm text-stone-600 dark:text-stone-400">
                 De rack: elk patchpaneel staat direct boven zijn switch.
               </figcaption>
             </figure>
-          </section>
-
-          <section class="flex flex-col gap-4">
-            <h2 class="text-2xl font-semibold md:text-3xl">Van Packet Tracer tot patchplan en aankooplijst</h2>
-            <p class="leading-relaxed">
-              Ik begon met de uitgangspunten: hoeveel werkplekken, printers en
-              access points er zijn en hoeveel reserve nodig is. Daarna tekende
-              ik de verdieping in Packet Tracer en mat ik er de kabellengtes
-              op. De langste kabel is 78,45 m, onder de grens van 90 m voor
-              Cat6. Vervolgens maakte ik een patchplan in Excel. Elke rij is
-              één poort, van wandcontactdoos over patchpaneel tot switchpoort,
-              met een vaste kleur per toestel: blauw voor een pc, geel voor een
-              telefoon, groen voor een printer en rood voor een access point.
-              In de racklayout staat elk toestel op zijn eigen U, met
-              kabelmanagement tussen elk patchpaneel en zijn switch. De twee
-              werkplekswitches zijn met glasvezel verbonden met de switch van
-              de servers en de router.
-            </p>
-            <p class="leading-relaxed">
-              Tot slot maakte ik een aankooplijst met echte producten uit
-              webshops, van switches en kabelrollen tot labeltape. De
-              aantallen rekenen mee met de uitgangspunten, en een overzicht
-              controleert of alles uit het patchplan ook gekocht is. Het geheel
-              kost ongeveer 11.000 euro inclusief btw.
-            </p>
           </section>
           <p>
             <a
