@@ -8,12 +8,50 @@
       name="description"
       content="Adriaan Schyvens, student systeem- en netwerkbeheer aan AP Hogeschool Antwerpen. Ontdek wie ik ben, wat ik studeer en aan welke projecten ik werk."
     />
+    <link rel="canonical" href="https://adriaanschyvens.be/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:site_name" content="Adriaan Schyvens" />
+    <meta
+      property="og:title"
+      content="Adriaan Schyvens — Student systeem- en netwerkbeheer"
+    />
+    <meta
+      property="og:description"
+      content="Bekijk mijn projecten rond servers, netwerken en Linux, en neem contact op voor een stageplaats."
+    />
+    <meta property="og:url" content="https://adriaanschyvens.be/" />
+    <meta
+      property="og:image"
+      content="https://adriaanschyvens.be/images/delen-1200x630.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Adriaan Schyvens — Portfolio systeem- en netwerkbeheer"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Adriaan Schyvens",
+        "url": "https://adriaanschyvens.be/",
+        "jobTitle": "Student systeem- en netwerkbeheer",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "AP Hogeschool"
+        },
+        "knowsAbout": ["systeembeheer", "netwerkbeheer", "Linux", "homelab"],
+        "sameAs": ["https://github.com/adriaanschyvens"]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
       rel="stylesheet"
     />
+    <link rel="preload" as="image" href="images/sfeerbeeld-01.webp" fetchpriority="high" />
     <script src="js/dark-init.js"></script>
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
@@ -309,16 +347,18 @@
             </div>
             <div class="flex flex-col items-center gap-4">
               <img
-                src="images/profielfoto-cropped.jpg"
+                src="images/profielfoto-cropped.webp"
                 alt="Adriaan Schyvens met een blauwe bril"
-                width="400"
-                height="400"
+                width="320"
+                height="320"
+                loading="lazy"
                 class="h-40 w-40 rounded-full object-cover"
               />
               <img
                 src="images/annacon-groepsfoto.webp"
-                width="1200"
-                height="900"
+                width="800"
+                height="600"
+                loading="lazy"
                 alt="Adriaan Schyvens met een groep op het evenement ANNACON"
                 class="aspect-4/3 w-full rounded-lg object-cover"
               />
@@ -356,6 +396,7 @@
             src="images/homelab-thumbnail.webp"
             width="800"
             height="450"
+            loading="lazy"
             alt="Illustratie van het homelab: een firewall tussen het internet en zes virtuele machines"
             class="aspect-video w-full rounded-lg object-cover"
           />
