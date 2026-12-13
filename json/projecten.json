@@ -32,19 +32,19 @@
         "link": "project-4.html"
     },
     {
-        "titel": "Leerplatform app",
-        "samenvatting": "Toekomstig project: de smartphone-app van het leerplatform met een studiefeed, audio en flashcards.",
-        "tools": "Svelte, TypeScript, AES-256-GCM",
-        "afbeelding": "images/leerplatform-app-thumbnail.webp",
-        "alt": "Illustratie van een smartphone met studiefeed, audio en flashcards die synchroniseert met een laptop",
-        "link": "project-5.html"
-    },
-    {
         "titel": "Ethernet-interpreter",
         "samenvatting": "Toekomstig project: nullen en enen op een netwerkinterface uitlezen als driver voor de hogere netwerklagen.",
         "tools": "Ethernet, netwerkstack",
         "afbeelding": "images/ethernet-thumbnail.webp",
         "alt": "Illustratie van binaire pulsen die een RJ45-poort binnenkomen en naar netwerklagen gaan",
+        "link": "project-5.html"
+    },
+    {
+        "titel": "Leerplatform app",
+        "samenvatting": "Toekomstig project: de smartphone-app van het leerplatform met een studiefeed, audio en flashcards.",
+        "tools": "Svelte, TypeScript, AES-256-GCM",
+        "afbeelding": "images/leerplatform-app-thumbnail.webp",
+        "alt": "Illustratie van een smartphone met studiefeed, audio en flashcards die synchroniseert met een laptop",
         "link": "project-6.html"
     }
 ]
