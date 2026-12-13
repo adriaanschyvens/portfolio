@@ -24,11 +24,11 @@
         "link": "project-leerplatform.html"
     },
     {
-        "titel": "Project 4",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "tools": "",
+        "titel": "Cybersecurity (in voorbereiding)",
+        "samenvatting": "Vooruitblik op netwerkbeveiliging, TLS/SSH, WAF, SIEM, Windows IAM-hardening en pakketanalyse.",
+        "tools": "Wireshark, PingCastle, Windows Server, Linux",
         "afbeelding": "images/placeholder.png",
-        "alt": "",
+        "alt": "Voorlopige afbeelding voor het aankomende cybersecurityproject",
         "link": "project-4.html"
     },
     {

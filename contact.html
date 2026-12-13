@@ -33,15 +33,28 @@
       href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="image" href="images/sfeerbeeld-01.webp" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      href="images/sfeerbeeld-01.webp"
+      fetchpriority="high"
+    />
     <script src="js/dark-init.js"></script>
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" href="logofiles/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="logofiles/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="logofiles/apple-touch-icon.png" />
-    <meta name="theme-color" content="#0f52ba" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0c3f90" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="theme-color"
+      content="#0f52ba"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#0c3f90"
+      media="(prefers-color-scheme: dark)"
+    />
     <script defer src="js/dark-mode.js"></script>
     <script defer src="js/script.js"></script>
     <link
@@ -59,7 +72,9 @@
     <script defer src="js/contact-kaart.js"></script>
     <script defer src="js/menu.js"></script>
   </head>
-  <body class="bg-mywhite-light text-lg text-stone-800 dark:bg-stone-900 dark:text-stone-100">
+  <body
+    class="bg-mywhite-light text-lg text-stone-800 dark:bg-stone-900 dark:text-stone-100"
+  >
     <a
       href="#inhoud"
       class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus:bg-stone-800 dark:focus-visible:outline-blue-300"
@@ -69,7 +84,9 @@
       <header
         class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4 dark:border-stone-700"
       >
-        <a href="index.html" class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+        <a
+          href="index.html"
+          class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
           ><svg
             class="w-full"
             viewBox="0 0 220 150"
@@ -101,11 +118,7 @@
                 stroke-width="2.2"
               />
             </g>
-            <g
-              fill="none"
-              stroke="#f5f0e8"
-              stroke-width="2"
-            >
+            <g fill="none" stroke="#f5f0e8" stroke-width="2">
               <circle cx="138" cy="28" r="9" />
               <ellipse cx="138" cy="28" rx="4" ry="9" />
               <path d="M129,28 H147" />
@@ -143,13 +156,7 @@
                 fill="#f5f0e8"
               />
             </g>
-            <rect
-              x="70"
-              y="52"
-              width="0"
-              height="62"
-              fill="#0f52ba"
-            />
+            <rect x="70" y="52" width="0" height="62" fill="#0f52ba" />
             <g>
               <path
                 d="M28,62 L54,83 L28,104"
@@ -287,7 +294,7 @@
             <p
               class="text-lg text-stone-100 text-shadow-lg text-shadow-black/40"
             >
-              Voorlopige tekst: waarvoor je me kan contacteren.
+              Stuur me een bericht over een stageplaats, een project of een vraag.
             </p>
           </section>
 
@@ -384,21 +391,38 @@
             </ul>
           </section>
           <section class="mx-auto flex w-full max-w-2xl flex-col gap-4">
-            <h2 class="text-2xl font-semibold md:text-3xl">Stuur me een bericht</h2>
+            <h2 class="text-2xl font-semibold md:text-3xl">
+              Stuur me een bericht
+            </h2>
             <p class="text-sm text-stone-600 dark:text-stone-400">
-              Velden met een <span class="text-red-700 dark:text-red-300">*</span> zijn verplicht.
+              Velden met een
+              <span class="text-red-700 dark:text-red-300">*</span> zijn
+              verplicht.
             </p>
             <form
               action="https://api.web3forms.com/submit"
               method="POST"
               class="grid max-w-2xl grid-cols-1 gap-4 md:grid-cols-2"
             >
-              <input type="hidden" name="access_key" value="89e8b863-f33e-4a2a-ae3c-47005c0d97ed" />
-              <input type="hidden" name="subject" value="Nieuw bericht via mijn portfolio" />
+              <input
+                type="hidden"
+                name="access_key"
+                value="89e8b863-f33e-4a2a-ae3c-47005c0d97ed"
+              />
+              <input
+                type="hidden"
+                name="subject"
+                value="Nieuw bericht via mijn portfolio"
+              />
               <input type="checkbox" name="botcheck" class="hidden" />
               <p>
                 <label for="naam" class="block font-medium"
-                  >naam <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label
+                  >naam
+                  <span
+                    class="text-red-700 dark:text-red-300"
+                    aria-hidden="true"
+                    >*</span
+                  ></label
                 >
                 <input
                   type="text"
@@ -408,13 +432,19 @@
                   required
                   class="peer mt-1 w-full rounded-lg border border-stone-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:border-stone-500 dark:bg-stone-800 dark:user-invalid:border-red-300 dark:focus-visible:outline-blue-300"
                 />
-                <span class="mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-300"
+                <span
+                  class="mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-300"
                   >Vul je naam in.</span
                 >
               </p>
               <p>
                 <label for="email" class="block font-medium"
-                  >e-mail <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label
+                  >e-mail
+                  <span
+                    class="text-red-700 dark:text-red-300"
+                    aria-hidden="true"
+                    >*</span
+                  ></label
                 >
                 <input
                   type="email"
@@ -425,16 +455,25 @@
                   aria-describedby="email-hulp"
                   class="peer mt-1 w-full rounded-lg border border-stone-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:border-stone-500 dark:bg-stone-800 dark:user-invalid:border-red-300 dark:focus-visible:outline-blue-300"
                 />
-                <span id="email-hulp" class="mt-1 block text-sm text-stone-600 dark:text-stone-400"
+                <span
+                  id="email-hulp"
+                  class="mt-1 block text-sm text-stone-600 dark:text-stone-400"
                   >Bijvoorbeeld naam@voorbeeld.be.</span
                 >
-                <span class="mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-300"
-                  >Dit e-mailadres bestaat niet, bijvoorbeeld naam@voorbeeld.be.</span
+                <span
+                  class="mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-300"
+                  >Dit e-mailadres bestaat niet, bijvoorbeeld
+                  naam@voorbeeld.be.</span
                 >
               </p>
               <p class="md:col-span-2">
                 <label for="bericht" class="block font-medium"
-                  >bericht <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label
+                  >bericht
+                  <span
+                    class="text-red-700 dark:text-red-300"
+                    aria-hidden="true"
+                    >*</span
+                  ></label
                 >
                 <textarea
                   id="bericht"
@@ -445,10 +484,13 @@
                   aria-describedby="bericht-hulp"
                   class="peer mt-1 w-full rounded-lg border border-stone-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:border-stone-500 dark:bg-stone-800 dark:user-invalid:border-red-300 dark:focus-visible:outline-blue-300"
                 ></textarea>
-                <span id="bericht-hulp" class="mt-1 block text-sm text-stone-600 dark:text-stone-400"
+                <span
+                  id="bericht-hulp"
+                  class="mt-1 block text-sm text-stone-600 dark:text-stone-400"
                   >Minstens 10 tekens.</span
                 >
-                <span class="mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-300"
+                <span
+                  class="mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-300"
                   >Je bericht is te kort, schrijf minstens 10 tekens.</span
                 >
               </p>
@@ -475,7 +517,9 @@
             class="flex flex-col gap-2 leading-relaxed sm:col-span-2 lg:col-span-1"
           >
             <h2 class="text-xl font-semibold">Bereikbaarheid</h2>
-            <p>Voorlopige tekst: wanneer en hoe je me het best bereikt.</p>
+            <p>
+              Ik woon in regio Antwerpen. Via e-mail of het formulier reageer ik meestal binnen een dag.
+            </p>
           </div>
         </aside>
       </div>
