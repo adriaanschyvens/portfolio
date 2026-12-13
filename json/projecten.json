@@ -32,19 +32,19 @@
         "link": "project-4.html"
     },
     {
-        "titel": "Project 5",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "tools": "",
+        "titel": "Mobiele app leerplatform (in voorbereiding)",
+        "samenvatting": "De smartphonekant van het leerplatform: een studiefeed met korte vragen, audio en flashcards voor onderweg.",
+        "tools": "Svelte, TypeScript, AES-256-GCM",
         "afbeelding": "images/placeholder.png",
-        "alt": "",
+        "alt": "Voorlopige afbeelding van de studiefeed op smartphone",
         "link": "project-5.html"
     },
     {
-        "titel": "Project 6",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "tools": "",
+        "titel": "Ethernet-interpreter & netwerkdriver",
+        "samenvatting": "Toekomstig project: nullen en enen op een netwerkinterface uitlezen als driver voor de hogere netwerklagen.",
+        "tools": "Ethernet, netwerkstack",
         "afbeelding": "images/placeholder.png",
-        "alt": "",
+        "alt": "Voorlopige afbeelding voor het uitlezen van Ethernet-frames",
         "link": "project-6.html"
     }
 ]
