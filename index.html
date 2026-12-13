@@ -64,6 +64,7 @@
     <script defer src="js/script.js"></script>
     <script defer src="js/kwetsbaarheden.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/vergroot.js"></script>
   </head>
   <body class="bg-mywhite-light text-lg text-stone-800 dark:bg-stone-900 dark:text-stone-100">
     <a
@@ -235,28 +236,28 @@
                   <a
                     href="project-leerplatform.html"
                     class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
-                    >Leerplatform</a
+                    >Mijn leerplatform</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-4.html"
                     class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
-                    >Cybersec</a
+                    >Cybersec (gepland)</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-5.html"
                     class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
-                    >Ethernet-interpreter</a
+                    >Ethernet-interpreter (gepland)</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-6.html"
                     class="block rounded-lg px-3 py-2 text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
-                    >Leerplatform app</a
+                    >Leerplatform mobiel (gepland)</a
                   >
                 </li>
               </ul>
@@ -353,6 +354,14 @@
                 of eerste job als systeem- of netwerkbeheerder mee te draaien,
                 bij te leren en problemen uit de praktijk op te lossen.
               </p>
+              <h3 class="text-xl font-semibold">Waar ik mee werk</h3>
+              <ul class="list-disc pl-6">
+                <li>Servers: Windows Server 2025 (Active Directory, DNS, DHCP, Server Core) en Linux</li>
+                <li>Netwerken: pfSense, gestructureerde bekabeling en Cisco Packet Tracer</li>
+                <li>Virtualisatie: VMware</li>
+                <li>Programmeren: Python, Rust, Svelte, Tauri, SQLite, HTML en CSS</li>
+                <li>Talen: Nederlands, Engels en Zweeds (C1)</li>
+              </ul>
               <p>
                 Bekijk
                 <a
@@ -369,6 +378,11 @@
               </p>
             </div>
             <div class="flex flex-col items-center gap-4">
+              <button
+                type="button"
+                data-vergroot
+                class="w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+              >
               <img
                 src="images/profielfoto-cropped.webp"
                 alt="Adriaan Schyvens met een blauwe bril"
@@ -377,6 +391,12 @@
                 loading="lazy"
                 class="aspect-square w-full rounded-lg object-cover"
               />
+              </button>
+              <button
+                type="button"
+                data-vergroot
+                class="w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+              >
               <img
                 src="images/annacon-groepsfoto.webp"
                 width="800"
@@ -385,6 +405,7 @@
                 alt="Adriaan Schyvens met een groep op het evenement ANNACON"
                 class="aspect-4/3 w-full rounded-lg object-cover"
               />
+              </button>
             </div>
           </section>
           <section class="flex flex-col gap-4">
@@ -408,6 +429,7 @@
                 class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-blue-300 dark:hover:text-red-300 dark:focus-visible:outline-blue-300"
                 >CISA Known Exploited Vulnerabilities Catalog</a
               >
+              (de beschrijvingen komen rechtstreeks van CISA en zijn in het Engels)
             </p>
           </section>
         </main>
@@ -415,7 +437,12 @@
         <aside
           class="grid grid-cols-1 gap-4 border-t border-stone-200 pt-8 sm:grid-cols-3 lg:grid-cols-1 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8 dark:border-stone-700"
         >
-          <img
+          <button
+                type="button"
+                data-vergroot
+                class="w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+              >
+              <img
             src="images/homelab-thumbnail.webp"
             width="800"
             height="450"
@@ -423,6 +450,7 @@
             alt="Illustratie van het homelab: een firewall tussen het internet en zes virtuele machines"
             class="aspect-video w-full rounded-lg object-cover"
           />
+              </button>
           <div
             class="flex flex-col gap-2 leading-relaxed sm:col-span-2 lg:col-span-1"
           >
@@ -451,6 +479,10 @@
         class="flex flex-col gap-2 border-t border-stone-200 py-6 text-sm text-stone-600 sm:flex-row sm:items-center sm:justify-between dark:border-stone-700 dark:text-stone-400"
       >
         <p>&copy; <span data-jaar>2026</span> Adriaan Schyvens</p>
+        <p class="flex gap-4">
+          <a href="https://github.com/adriaanschyvens" class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-blue-300 dark:hover:text-red-300 dark:focus-visible:outline-blue-300">GitHub</a>
+          <a href="https://www.linkedin.com/in/adriaan-schyvens" class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-blue-300 dark:hover:text-red-300 dark:focus-visible:outline-blue-300">LinkedIn</a>
+        </p>
         <img
           src="logofiles/logo-naam.svg"
           alt=""
@@ -460,6 +492,28 @@
         />
       </footer>
     </div>
+    <dialog
+      id="vergroting"
+      class="m-auto max-h-[95vh] max-w-[95vw] rounded-lg bg-white p-3 backdrop:bg-black/70 dark:bg-stone-800"
+    >
+      <div class="flex flex-col items-end gap-2">
+        <button
+          id="vergroting-sluit"
+          type="button"
+          class="rounded-lg bg-myblue px-3 py-1 text-base text-mywhite focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+        >
+          Sluiten
+        </button>
+        <img
+          id="vergroting-foto"
+          src="images/placeholder.png"
+          width="678"
+          height="452"
+          alt=""
+          class="max-h-[85vh] max-w-[90vw] w-auto rounded-lg"
+        />
+      </div>
+    </dialog>
     <template id="sjabloon">
       <article
         class="flex flex-col gap-3 rounded-lg border border-stone-200 bg-white p-5 dark:border-stone-700 dark:bg-stone-800"

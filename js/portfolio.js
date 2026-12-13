@@ -23,7 +23,14 @@ fetch("json/projecten.json")
             const afbeelding = kaartje.querySelector('[data-veld="afbeelding"]');
             afbeelding.src = project.afbeelding;
             afbeelding.alt = project.alt;
-            kaartje.querySelector('[data-veld="titel"]').textContent = project.titel;
+            const titel = kaartje.querySelector('[data-veld="titel"]');
+            titel.textContent = project.titel;
+            if (project.gepland) {
+                const label = document.createElement("span");
+                label.className = "rounded-lg bg-myblue px-3 py-1 text-sm text-mywhite";
+                label.textContent = "Gepland";
+                titel.append(" ", label);
+            }
             kaartje.querySelector('[data-veld="samenvatting"]').textContent = project.samenvatting;
             kaartje.querySelector('[data-veld="tools"]').textContent = project.tools;
             lijst.append(kaartje);

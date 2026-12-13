@@ -16,7 +16,7 @@
         "link": "project-webwiz.html"
     },
     {
-        "titel": "Leerplatform",
+        "titel": "Mijn leerplatform",
         "samenvatting": "Een eigen desktop-app die Digitap vervangt: één rustig overzicht van elk vak.",
         "tools": "Tauri, Rust, Svelte, SQLite, Claude",
         "afbeelding": "images/p-dashboard-kaart.webp",
@@ -25,26 +25,29 @@
     },
     {
         "titel": "Cybersec",
-        "samenvatting": "Toekomstig project: netwerkbeveiliging, TLS/SSH, WAF, SIEM, Windows IAM-hardening en pakketanalyse.",
+        "samenvatting": "Netwerkbeveiliging, TLS/SSH, WAF, SIEM, Windows IAM-hardening en pakketanalyse.",
         "tools": "Wireshark, PingCastle, Windows Server, Linux",
         "afbeelding": "images/cybersec-thumbnail.webp",
         "alt": "Illustratie van een firewall-poort en schild met hangslot die serverracks beschermen",
-        "link": "project-4.html"
+        "link": "project-4.html",
+        "gepland": true
     },
     {
         "titel": "Ethernet-interpreter",
-        "samenvatting": "Toekomstig project: nullen en enen op een netwerkinterface uitlezen als driver voor de hogere netwerklagen.",
+        "samenvatting": "Nullen en enen op een netwerkinterface uitlezen als driver voor de hogere netwerklagen.",
         "tools": "Ethernet, netwerkstack",
         "afbeelding": "images/ethernet-thumbnail.webp",
         "alt": "Illustratie van binaire pulsen die een RJ45-poort binnenkomen en naar netwerklagen gaan",
-        "link": "project-5.html"
+        "link": "project-5.html",
+        "gepland": true
     },
     {
-        "titel": "Leerplatform app",
-        "samenvatting": "Toekomstig project: de smartphone-app van het leerplatform met een studiefeed, audio en flashcards.",
+        "titel": "Leerplatform mobiel",
+        "samenvatting": "De smartphone-app van het leerplatform met een studiefeed, audio en flashcards.",
         "tools": "Svelte, TypeScript, AES-256-GCM",
         "afbeelding": "images/leerplatform-app-thumbnail.webp",
         "alt": "Illustratie van een smartphone met studiefeed, audio en flashcards die synchroniseert met een laptop",
-        "link": "project-6.html"
+        "link": "project-6.html",
+        "gepland": true
     }
 ]
