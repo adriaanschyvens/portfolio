@@ -23,6 +23,7 @@ fetch("json/projecten.json")
             const afbeelding = kaartje.querySelector('[data-veld="afbeelding"]');
             afbeelding.src = project.afbeelding;
             afbeelding.alt = project.alt;
+            kaartje.querySelector('[data-veld="bron"]').textContent = "Bron: " + project.bron + ".";
             const titel = kaartje.querySelector('[data-veld="titel"]');
             titel.textContent = project.titel;
             if (project.gepland) {

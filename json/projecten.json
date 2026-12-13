@@ -5,7 +5,8 @@
         "tools": "VMware, Windows Server 2025, pfSense, Linux",
         "afbeelding": "images/homelab-thumbnail.webp",
         "alt": "Illustratie van het homelab: een firewall tussen het internet en zes virtuele machines",
-        "link": "project-homelab.html"
+        "link": "project-homelab.html",
+        "bron": "gemaakt met Gemini Nano Banana 3"
     },
     {
         "titel": "Webwiz",
@@ -13,7 +14,8 @@
         "tools": "Cisco Packet Tracer",
         "afbeelding": "images/webwiz-plattegrond-kaart.webp",
         "alt": "Plattegrond van het kantoor van Webwiz in Packet Tracer met alle wandcontactdozen en toestellen",
-        "link": "project-webwiz.html"
+        "link": "project-webwiz.html",
+        "bron": "eigen screenshot uit Cisco Packet Tracer"
     },
     {
         "titel": "Mijn leerplatform",
@@ -21,7 +23,8 @@
         "tools": "Tauri, Rust, Svelte, SQLite, Claude",
         "afbeelding": "images/p-dashboard-kaart.webp",
         "alt": "Het dashboard van het leerplatform met deadlines, het rooster van vandaag en een studiekalender",
-        "link": "project-leerplatform.html"
+        "link": "project-leerplatform.html",
+        "bron": "eigen screenshot van mijn leerplatform"
     },
     {
         "titel": "Cybersec",
@@ -29,8 +32,9 @@
         "tools": "Wireshark, PingCastle, Windows Server, Linux",
         "afbeelding": "images/cybersec-thumbnail.webp",
         "alt": "Illustratie van een firewall-poort en schild met hangslot die serverracks beschermen",
-        "link": "project-4.html",
-        "gepland": true
+        "link": "project-cybersec.html",
+        "gepland": true,
+        "bron": "gemaakt met Gemini Nano Banana 3"
     },
     {
         "titel": "Ethernet-interpreter",
@@ -38,8 +42,9 @@
         "tools": "Ethernet, netwerkstack",
         "afbeelding": "images/ethernet-thumbnail.webp",
         "alt": "Illustratie van binaire pulsen die een RJ45-poort binnenkomen en naar netwerklagen gaan",
-        "link": "project-5.html",
-        "gepland": true
+        "link": "project-ethernet-interpreter.html",
+        "gepland": true,
+        "bron": "gemaakt met Gemini Nano Banana 3"
     },
     {
         "titel": "Leerplatform mobiel",
@@ -47,7 +52,8 @@
         "tools": "Svelte, TypeScript, AES-256-GCM",
         "afbeelding": "images/leerplatform-app-thumbnail.webp",
         "alt": "Illustratie van een smartphone met studiefeed, audio en flashcards die synchroniseert met een laptop",
-        "link": "project-6.html",
-        "gepland": true
+        "link": "project-leerplatform-mobiel.html",
+        "gepland": true,
+        "bron": "gemaakt met Gemini Nano Banana 3"
     }
 ]
