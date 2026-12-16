@@ -74,111 +74,83 @@
         class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 py-4 dark:border-stone-700"
       >
         <a
-          href="index.html" aria-label="Adriaan Schyvens, naar de startpagina"
-          class="block w-24 rounded-lg md:w-28 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
-          ><svg
-            class="w-full"
-            viewBox="0 0 220 150"
+          href="index.html"
+          aria-label="Adriaan Schyvens, naar de startpagina"
+          class="block w-28 rounded-lg md:w-36 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:focus-visible:outline-blue-300"
+        ><svg
+            class="block h-auto w-full"
+            viewBox="0 0 440 300"
+            width="440"
+            height="300"
             role="img"
             aria-label="Adriaan Schyvens, naar de startpagina"
           >
-            <rect width="220" height="150" rx="16" fill="#0f52ba" />
-            <g>
-              <circle
-                cx="30"
-                cy="26"
-                r="7"
-                fill="none"
-                stroke="#f5f0e8"
-                stroke-width="2.4"
-              />
-              <circle
-                cx="48"
-                cy="26"
-                r="7"
-                fill="none"
-                stroke="#f5f0e8"
-                stroke-width="2.4"
-              />
-              <path
-                d="M36,25 Q39,22 42,25"
-                fill="none"
-                stroke="#f5f0e8"
-                stroke-width="2.2"
-              />
-            </g>
-            <g fill="none" stroke="#f5f0e8" stroke-width="2">
-              <circle cx="138" cy="28" r="9" />
-              <ellipse cx="138" cy="28" rx="4" ry="9" />
-              <path d="M129,28 H147" />
-            </g>
-            <g>
-              <circle cx="168" cy="36" r="2" fill="#f5f0e8" />
-              <path
-                d="M163.8,31.8 A6,6 0 0 1 172.2,31.8 M160.2,28.2 A11,11 0 0 1 175.8,28.2 M156.7,24.7 A16,16 0 0 1 179.3,24.7"
-                fill="none"
-                stroke="#f5f0e8"
-                stroke-width="2"
-                stroke-linecap="round"
-              />
-            </g>
-            <g>
-              <path
-                d="M198,18 L206.7,23 L206.7,33 L198,38 L189.3,33 L189.3,23 Z M198,28 L189.3,23 M198,28 L206.7,23 M198,28 V38"
-                fill="none"
-                stroke="#f5f0e8"
-                stroke-width="2"
-                stroke-linejoin="round"
-              />
-            </g>
-            <g>
-              <path
-                transform="translate(70.00,106) scale(0.0480,-0.0480)"
-                d="M43 0 229 730H371L558 0H448L404 185H197L153 0ZM217 275H383L333 485Q320 541 311.5 582Q303 623 300 639Q297 623 289 582Q281 541 267 486Z"
-                fill="#f5f0e8"
-              />
-              <circle cx="113.20" cy="101.00" r="7.00" fill="#f5f0e8" />
-              <circle cx="113.20" cy="101.00" r="4.80" fill="#4a1620" />
-              <path
-                transform="translate(127.60,106) scale(0.0480,-0.0480)"
-                d="M303 -10Q195 -10 130 47Q65 104 65 203H171Q171 148 207 116.5Q243 85 303 85Q362 85 396 117Q430 149 430 202Q430 242 408 272Q386 302 345 313L240 341Q166 361 123.5 414Q81 467 81 541Q81 601 107.5 645.5Q134 690 183 715Q232 740 297 740Q362 740 411.5 715Q461 690 488.5 645.5Q516 601 516 542H410Q410 589 378.5 617.5Q347 646 297 646Q247 646 216.5 617.5Q186 589 186 543Q186 506 206.5 481Q227 456 264 446L372 417Q448 397 492 339Q536 281 536 202Q536 137 507 89.5Q478 42 426 16Q374 -10 303 -10Z"
-                fill="#f5f0e8"
-              />
-            </g>
-            <rect x="70" y="52" width="0" height="62" fill="#0f52ba" />
-            <g>
-              <path
-                d="M28,62 L54,83 L28,104"
-                fill="none"
-                stroke="#f5f0e8"
-                stroke-width="17"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M28,62 L54,83 L28,104"
-                fill="none"
-                stroke="#4a1620"
-                stroke-width="11"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </g>
-            <rect
-              x="159.40"
-              y="100.00"
-              width="26.80"
-              height="7.01"
-              rx="2"
-              fill="#faf8f4"
-            /></svg
-        ></a>
+            <defs>
+              <filter id="wc-edge" x="-25%" y="-25%" width="150%" height="150%">
+                <feTurbulence
+                  type="fractalNoise"
+                  baseFrequency="0.032"
+                  numOctaves="4"
+                  seed="7"
+                  result="noise"
+                />
+                <feDisplacementMap
+                  in="SourceGraphic"
+                  in2="noise"
+                  scale="42"
+                  xChannelSelector="R"
+                  yChannelSelector="G"
+                />
+              </filter>
+              <mask id="wc-mask">
+                <rect width="440" height="300" fill="black" />
+                <g filter="url(#wc-edge)">
+                  <circle class="wc-drop wc-drop-1" cx="115" cy="115" r="245" fill="white" />
+                  <circle class="wc-drop wc-drop-2" cx="215" cy="190" r="225" fill="white" />
+                  <circle class="wc-drop wc-drop-3" cx="355" cy="220" r="215" fill="white" />
+                  <circle class="wc-drop wc-drop-4" cx="360" cy="85" r="190" fill="white" />
+                </g>
+                <rect class="wc-settle" width="440" height="300" fill="white" />
+              </mask>
+            </defs>
+            <image class="logo-light" href="logofiles/logo-as-ink.webp" width="440" height="300" />
+            <image class="logo-light" href="logofiles/logo-as-static.webp" width="440" height="300" mask="url(#wc-mask)" />
+            <image class="logo-dark" href="logofiles/logo-as-dark-ink.webp" width="440" height="300" />
+            <image class="logo-dark" href="logofiles/logo-as-dark-static.webp" width="440" height="300" mask="url(#wc-mask)" />
+          </svg></a>
         <button
           type="button"
           id="modus-knop"
-          class="ml-auto rounded-lg border border-stone-200 px-3 py-2 text-sm text-stone-700 hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue md:order-last md:ml-0 dark:border-stone-700 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
+          aria-label="Schakel naar donkere modus"
+          title="Schakel naar donkere modus"
+          aria-pressed="false"
+          class="ml-auto inline-flex size-10 cursor-pointer items-center justify-center rounded-lg border border-stone-200 text-stone-700 transition-colors hover:bg-mywhite hover:text-myblue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue md:order-last md:ml-0 dark:border-stone-700 dark:text-stone-200 dark:hover:bg-stone-800 dark:hover:text-blue-300 dark:focus-visible:outline-blue-300"
         >
-          Donkere modus
+          <svg
+            class="modus-maan size-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11Z" />
+          </svg>
+          <svg
+            class="modus-zon size-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4.25" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
+          </svg>
         </button>
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
         <label
@@ -390,7 +362,6 @@
                 class="aspect-square w-full rounded-lg object-cover"
               />
               </button>
-              <figcaption class="text-sm text-stone-600 dark:text-stone-400">Bron: eigen foto.</figcaption>
               </figure>
               <figure class="flex w-full flex-col gap-2">
               <button
@@ -407,7 +378,6 @@
                 class="aspect-4/3 w-full rounded-lg object-cover"
               />
               </button>
-              <figcaption class="text-sm text-stone-600 dark:text-stone-400">Bron: eigen foto.</figcaption>
               </figure>
             </div>
           </section>
@@ -455,7 +425,6 @@
             class="aspect-video w-full rounded-lg object-cover"
           />
               </button>
-          <figcaption class="text-sm text-stone-600 dark:text-stone-400">Bron: gemaakt met Gemini Nano Banana 3.</figcaption>
           </figure>
           <div
             class="flex flex-col gap-2 leading-relaxed sm:col-span-2 lg:col-span-1"
@@ -484,17 +453,27 @@
       <footer
         class="flex flex-col gap-2 border-t border-stone-200 py-6 text-sm text-stone-600 sm:flex-row sm:items-center sm:justify-between dark:border-stone-700 dark:text-stone-400"
       >
-        <p>&copy; <span data-jaar>2026</span> Adriaan Schyvens. Sfeerbeelden gemaakt met Canva AI.</p>
+        <p>&copy; <span data-jaar>2026</span> Adriaan Schyvens. Afbeeldingen en diagrammen gemaakt met Canva AI, Gemini Nano Banana 3 en Claude.</p>
         <p class="flex gap-4">
           <a href="https://github.com/adriaanschyvens" class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-blue-300 dark:hover:text-red-300 dark:focus-visible:outline-blue-300">GitHub</a>
           <a href="https://www.linkedin.com/in/adriaan-schyvens" class="text-myblue underline hover:text-myred focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-myblue dark:text-blue-300 dark:hover:text-red-300 dark:focus-visible:outline-blue-300">LinkedIn</a>
         </p>
         <img
-          src="logofiles/logo-naam.svg"
+          src="logofiles/logo-as-static.webp"
           alt=""
-          width="220"
-          height="150" aria-hidden="true"
-          class="w-24"
+          width="440"
+          height="300"
+          loading="lazy"
+          aria-hidden="true"
+          class="logo-light h-auto w-28"
+        /><img
+          src="logofiles/logo-as-dark-static.webp"
+          alt=""
+          width="440"
+          height="300"
+          loading="lazy"
+          aria-hidden="true"
+          class="logo-dark h-auto w-28"
         />
       </footer>
     </div>
